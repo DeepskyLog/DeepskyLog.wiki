@@ -134,8 +134,8 @@ In addition, DeepskyLog includes some popular observing programs like Caldwell o
 * Bibcode (1958): [1958csca.book.....A](http://adsabs.harvard.edu/abs/1958csca.book.....A)
 
 
-**Bi: Biurakan**
-> Catalogue of 13 open clusters listed in 1959 - 1960 by the Biurakan Astrophysical Observatory in Armenia. B.E. Markarian is amoung this institute's most famous astronomers. Bi 6 seems to be unrecorded.
+**Biur: Biurakan**
+> Catalogue of 13 open clusters listed in 1959 - 1960 by the Biurakan Astrophysical Observatory in Armenia. B.E. Markarian is amoung this institute's most famous astronomers. Biur 6 seems to be unrecorded.
 
 
 ### Planetary Nebula
