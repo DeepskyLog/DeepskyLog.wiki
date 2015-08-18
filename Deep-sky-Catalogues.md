@@ -8,11 +8,11 @@ Currently, many more astronomical catalogues exist that usually are the result o
 In addition, DeepskyLog includes some popular observing programs like Caldwell or the Herschel 400 as 'catalogues'.
 
 
-
+[Alphabetical Listing](#Alphabetical Listing) |
 [Popular Catalogues](#Popular Catalogues) |
 [Visual Catalogues](#Visual Catalogues) |
 [Non-visual Catalogues](#Non-visual Catalogues) |
-[Alphabetical Listing](#Alphabetical Listing)
+
 
 
 [Galactic Nebula](#Galactic Nebula) |
@@ -26,6 +26,41 @@ In addition, DeepskyLog includes some popular observing programs like Caldwell o
 
 ***
 
+## Alphabetical Listing <a name="Alphabetical Listing"></a>  [:arrow_up_small:](#top)
+
+Catalogue      | Full Name                                  | Primary type of objects | Objects | Published
+-------------- | -------------------                        | ----------------------- | ------- |----------
+[Abell](#Abell)| Abell                                      | planetary nebula        |         |1966
+[ADS](#ADS)    | Aitken                                     | double stars            |         |1932
+[AGC](#AGC)    | Abell Catalog of Rich Clusters of Galaxies | double stars            |         |1958, 1989
+[Arp](#Arp)    | Arp Atlas of peculiar galaxies             | galaxies                |         |1966
+[ASCC](#ASCC)  | Galactic open clusters from the ASCC       | open clusters           |         |2005
+[B](#B)        | Barnard                                    | dark nebula             |         |1927
+[Bark](#Bark)  | Barkhatova                                 | open clusters           |         |1927
+[Basel](#Basel)| Basel                                      | open clusters           |         |1971
+[Berk](#Berk)  | Berkeley                                   | open clusters           |         |1958
+[Biur](#Biur)  | Biurakan                                   | open clusters           |         |1959 - 1960
+[Bl](#Bl)      | Blanco                                     | open clusters           |         | 
+[Bo](#Bo)      | Bochum                                     | open clusters           |         |
+[C](#C)        | Caldwell                                   | various                 |109      |1995
+[Ced](#Ced)    | Cederblad                                  | galactic nebula         |         |1946
+[CGCG](#CGCG)  | Catalogue of Galaxies and Clusters of Galaxies | galaxies, galaxy clusters|     |1961-1968
+[Cr](#Cr)      | Collinder                                  | open clusters           |         |
+[Cz](#Cz)      | Czernik                                    | open clusters           |         |
+[Do](#Do)      | Dolinze                                    | open clusters           |         |
+[DoDz](#DoDz)  | Dolinze/Dzimselejsvili                     | open clusters           |         |
+[DWB](#DWB)    | Dickel, Wendker, Bieritz                   | galactic nebula         |         |1969
+[Fr](#Fr)      | Frolov                                     | open clusters           |         |
+[H400](#H400)  | Herschel 400                               | various                 |         |1980
+[HII](#H400)   | Herschel II                                | various                 |         |1997
+[IC](#IC)      | Index Catalogue                            | various                 |         |1895 - 1908
+[LBN](#LBN)    | Lynds                                      | galactic nebula         |         |1965
+[LDN](#LDN)    | Lynds                                      | dark nebula             |         |1962
+[M](#M)        | Messier                                    | various                 |110      |1774 - 1781
+[Mi](#Mi)      | Minkowski                                  | galactic nebula         |         |1946 - 1948
+[NGC](#NGC)    | New General Catalog                        | various                 |         |1888
+[Sh2](#Sh2)    | Sharpless                                  | galactic nebula         |         |1959
+[vdBC](#vdB)   | van den Bergh                              | galactic nebula         |         |1966
 
 ## Popular Catalogues <a name="Popular Catalogues"></a>  [:arrow_up_small:](#top)
 
@@ -127,6 +162,12 @@ In addition, DeepskyLog includes some popular observing programs like Caldwell o
 
 ### Open clusters <a name="Open Clusters"></a>  [:arrow_up_small:](#top)
 
+####ASCC: Galactic open clusters from the All-Sky Compiled Catalogue <a name="ASCC"></a>
+> List of 130 open clusters, found in the All-Sky Compiled Catalogue of 2.5 million stars (ASCC-2.5). The lists contains 109 new open clusters, and confirmed 21 others.
+
+* Bibcode: [2005A&A...440..403K](http://adsabs.harvard.edu/cgi-bin/bib_query?2005A&A...440..403K)
+
+
 ####Bark: Barkhatova  <a name="Bark"></a>  [:arrow_up_small:](#top)
 > During his investigation of other open clusters, Russian astronomer Barkhatova identified additional clusters.
 
@@ -151,42 +192,48 @@ In addition, DeepskyLog includes some popular observing programs like Caldwell o
 
 ### Planetary Nebula <a name="Planetary Nebula"></a>  [:arrow_up_small:](#top)
 
+####Abell: Abell Catalog of Planetary Nebulae <a name="Abell"></a>
+> This is a list of 86 planetary nebula identified by George Abell on the plates of the [first Palomar Observatory Sky Survey](http://adsabs.harvard.edu/abs/1959ASPL....8..121A). Abell 11, 32, 76, 85 were later not confirmed as planetary nebula. Notable entries include the Medusa Nebula (Abell 21) and Abell 39. This list is not to be confused with the Abell catalogue of rich clusters of galaxies (acronym AGC or AGO).
+
+* Bibcode: [1966ApJ...144..259A](http://adsabs.harvard.edu/abs/1966ApJ...144..259A)
+
+
 ### Stars <a name="Stars"></a>  [:arrow_up_small:](#top)
+
+####ADS: Aitken, New general catalogue of Double Stars <a name="ADS"></a>
+> Catalogue of 17.180 double stars north of declination -30°, compiled by Robert Grant Aitken in 1932. It was a successor to the Burnham Double Star Catalogue.
+
+* Bibcode: [1932ApJ....76..320V](http://adsabs.harvard.edu/abs/1932ApJ....76..320V)
 
 ### Globular Clusters  <a name="Globular Clusters"></a>  [:arrow_up_small:](#top)
 
 ### Galaxies <a name="Galaxies"></a>  [:arrow_up_small:](#top)
 
+#### Arp : Arp Atlas of Peculiar Galaxies <a name="Arp"></a>
+> In 1959, Vorontsov and Velyaminov catalogued 355 peculiar galaxies based on the first Palomar Sky Survey. Halton Arp had the opportuniy to turn the 200-inch individually on the most interesting objects. In 1966 he compiled this atlas of 338 objects with the aim to present a number of examples of various kinds of peculiar galaxies. The atlas displays them in groupings that appear roughly similar, thereby furnishing also a rough, initial classification. Mr. Arp's hope was to clarify the workings of galaxies themselves, to reveal physical processes and how they operate in galaxies, and ultimately to furnish a better understanding of the workings of the universe as a whole.
+
+The original Arp Atlas of Peculiar Galaxies is reproduced [here](http://ned.ipac.caltech.edu/level5/Arp/Arp_contents.html).
+
+
+####CGCG : Catalogue of Galaxies and Clusters of Galaxies <a name="CGCG"></a>
+> Also known as the Zwicky Galaxy Catalog (ZWG) or "The Red Book". This catalogue was compiled by the swiss astronomer Fritz Zwicky and his team, published in 6 volumes between 1961 and 1968. The full catalogue contains 29.418 Galaxies and 9.134 Clusters recorded on plates of the Palomar sky survey. The purpose was to cover all galaxies brighter than 15.5mag north of declination -30°.
+
+* Bibcode vol. 1 [1961cgcg.book.....Z](http://adsabs.harvard.edu/abs/1961cgcg.book.....Z)
+* Bibcode vol. 2 [1963cgcg.book.....Z](http://adsabs.harvard.edu/abs/1963cgcg.book.....Z)
+* Bibcode vol. 3 [1966CGCG3.C...0000Z](http://adsabs.harvard.edu/abs/1966CGCG3.C...0000Z)
+* Bibcode vol. 4 
+* Bibcode vol. 5 [1965CGCG5.C...0000Z](http://adsabs.harvard.edu/abs/1965CGCG5.C...0000Z)
+* Bibcode vol. 6 [1968CGCG6.C...0000Z](http://adsabs.harvard.edu/abs/1968CGCG6.C...0000Z)
+
+
 ### Galaxy Clusters  <a name="Galaxy Clusters"></a>  [:arrow_up_small:](#top)
+
+####AGC: Abell Catalog of rich clusters of galaxies <a name="AGC"></a>
+> This catalogue is the best known work of George O. Abell. The original catalogue of 1958 listed 2712 rich clusters of at galaxies, found during the first Palomar Observatory Sky Survey on plates taken with the 48" Schmidt telescope. The catalog was subsequently extended to include clusters at the southern hemisphere, collected from a survey of UK 1.2m Schmidt telescope and now includes 4073 galaxy clusters with at least 30 members.
+
+* Bibcode (1958): [1958ApJS....3..211A](http://adsabs.harvard.edu/abs/1958ApJS....3..211A)
+* Bibcode (1989): [1989ApJS...70....1A](http://adsabs.harvard.edu/abs/1989ApJS...70....1A)
+
 
 ## Non-visual Catalogues  <a name="Non-visual Catalogues"></a>  [:arrow_up_small:](#top)
 
-## Alphabetical Listing <a name="Alphabetical Listing"></a>  [:arrow_up_small:](#top)
-
-Catalogue      | Full Name           | Primary type of objects | Published
--------------- | ------------------- | ----------------------- | -------
-[B](#B)        | Barnard             | dark nebula             | 1927
-[Bark](#Bark)  | Barkhatova          | open clusters           | 1927
-[Basel](#Basel)| Basel               | open clusters           | 1971
-[Berk](#Berk)  | Berkeley            | open clusters           | 1958
-[Biur](#Biur)  | Biurakan            | open clusters           | 1959 - 1960
-[Bl](#Bl)      | Blanco              | open clusters           | 
-[Bo](#Bo)      | Bochum              | open clusters           | 
-[C](#C)        | Caldwell            | various                 | 1995
-[Ced](#Ced)    | Cederblad           | galactic nebula         | 1946
-[Cr](#Cr)      | Collinder           | open clusters           |
-[Cz](#Cz)      | Czernik             | open clusters           |
-[Do](#Do)      | Dolinze             | open clusters           |
-[DoDz](#DoDz)  | Dolinze/Dzimselejsvili   | open clusters      |
-[DWB](#DWB)    | Dickel, Wendker, Bieritz | galactic nebula    | 1969
-[Fr](#Fr)      | Frolov              | open clusters           |
-[H400](#H400)  | Herschel 400        | various                 | 1980
-[HII](#H400)   | Herschel II         | various                 | 1997
-[IC](#IC)      | Index Catalogue     | various                 | 1895 - 1908
-[LBN](#LBN)    | Lynds               | galactic nebula         | 1965
-[LDN](#LDN)    | Lynds               | dark nebula             | 1962
-[M](#M)        | Messier             | various                 | 1774 - 1781
-[Mi](#Mi)      | Minkowski           | galactic nebula         | 1946 - 1948
-[NGC](#NGC)    | New General Catalog | various                 | 1888
-[Sh2](#Sh2)    | Sharpless           | galactic nebula         | 1959
-[vdBC](#vdB)   | van den Bergh       | galactic nebula         | 1966
