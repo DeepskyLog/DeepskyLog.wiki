@@ -26,3 +26,9 @@ New possibilities to sort and search the (many) tables of DeepskyLog:
 These changes will be seen on almost all DeepskyLog columns. 
 
 ![The new tablesorter options](https://github.com/DeepskyLog/Documents/blob/master/Images/Release%20Notes/5.0/tableSorter.png)
+
+## Mobile devices
+
+DeepskyLog 5.0 will finally be usable on mobile devices such as smartphones and tablets. The user interface will adapt automatically when a smaller screen is used. 
+
+![The mobile version of DeepskyLog](https://github.com/DeepskyLog/Documents/blob/master/Images/Release%20Notes/5.0/mobile.png)
