@@ -32,3 +32,15 @@ These changes will be seen on almost all DeepskyLog columns.
 DeepskyLog 5.0 will finally be usable on mobile devices such as smartphones and tablets. The user interface will adapt automatically when a smaller screen is used. 
 
 ![The mobile version of DeepskyLog](https://github.com/DeepskyLog/Documents/blob/master/Images/Release%20Notes/5.0/mobile.png)
+
+## Reworked 'My locations' page.
+
+DeepskyLog 5.0 changes the way you work with observing sites. 
+
++ The actual weather predictions (using ClearOutside) are shown for your observing sites. 
+
+![Weather conditions for your observing sites](https://github.com/DeepskyLog/Documents/blob/master/Images/Release%20Notes/5.0/location1.png)
+
++ Adding an observing site does not longer happen manually, but is done interactively using Google Maps. Just search for a location and drag and drop to finetune the spot. On the map, you will see all your personal observing sites.
+
+![Using google maps to add locations](https://github.com/DeepskyLog/Documents/blob/master/Images/Release%20Notes/5.0/location2.png)
