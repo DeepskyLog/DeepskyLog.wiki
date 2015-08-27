@@ -44,3 +44,9 @@ DeepskyLog 5.0 changes the way you work with observing sites.
 + Adding an observing site does not longer happen manually, but is done interactively using Google Maps. Just search for a location and drag and drop to finetune the spot. On the map, you will see all your personal observing sites.
 
 ![Using google maps to add locations](https://github.com/DeepskyLog/Documents/blob/master/Images/Release%20Notes/5.0/location2.png)
+
+## Awards
+
+DeepskyLog 5.0 adds awards, implemented as DeepskyLog stars. Collect DeepskyLog stars by logging observations of the Messier, Herschel-400, Herschel-II objects and by drawing them!
+
+![The new DeepskyLog awards](https://github.com/DeepskyLog/Documents/blob/master/Images/Release%20Notes/5.0/DeepskyLogStars.png)
