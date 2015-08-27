@@ -1,6 +1,6 @@
 # What's new in DeepskyLog 5.0?
 
-DeepskyLog 5.0 was released August XX, 2015. Focus in DeepskyLog 5.0 was on the new layout. However, a lot of new functionalities were also added.
+DeepskyLog 5.0 was released August 28, 2015. Focus in DeepskyLog 5.0 was on the new layout. However, a lot of new functionalities were also added.
 
 ## A brand new look
 
