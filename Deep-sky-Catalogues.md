@@ -1,11 +1,11 @@
 # Deep sky Catalogues <a name="Top"></a>
 
 
-Deep sky objects are identified by their index number in one or more astronomical catalogues. Well-known catalogues are those Charles Messier (M) completed at the end of the 18th century and the New General Catalogue (NGC), first published at the end of the 19th century. These classic catalogues list a variety of object types, including some of the most famous objects in the sky.
+Deep sky objects are identified by their index number in one or more astronomical catalogues. Classic catalogues like those from Charles Messier (M) or Dreyer's New General Catalogue (NGC) were based on visual observation and list a variety of object types, including some of the most famous objects in the sky.
 
-Currently, many more astronomical catalogues exist that usually are the result of an astronomical survey dedicated to specific types of objects. These surveys were no longer made by naked eye observation and some of these surveys may list objects that cannot even be detected with optical telescopes. Such objects may only be included in DeepskyLog if their visual counterpart is visible. Many objects are listed in several catalogues, and DeepskyLog can identify an object by any of these catalogue entries.
+Now, many more astronomical catalogues exist that usually are the result of an astronomical survey dedicated to specific types of objects. These surveys were no longer made by visual observation and some of these surveys may list objects that cannot even be detected with optical telescopes. Such objects may only be included in DeepskyLog if their visual counterpart is visible. Many objects are listed in several catalogues, and DeepskyLog can identify an object by any of these catalogue entries.
 
-In addition, DeepskyLog includes some popular observing programs like Caldwell or the Herschel 400 as 'catalogues'.
+In addition to astronomical catalogues, DeepskyLog includes some popular observing programs like Caldwell or the Herschel 400 as 'catalogues', as well as objects named after their discover.
 
 
 [Alphabetical Listing](#Alphabetical Listing) |
@@ -56,7 +56,8 @@ Catalogue      | Full Name                                  | Primary type of ob
 [G](#G)        | Globular Clusters from the Atlas of the Andromeda Galaxy | globular clusters | 355| 1981 - 1983
 [H](#H)        | Harvard                                    | open clusters           |         |
 [H400](#H400)  | Herschel 400                               | various                 | 400     |1980
-[HII](#H400)   | Herschel II                                | various                 | 400     |1997
+[HCG](#HCG)    | Hickson's Compact Groups of Galaxies       | galaxy groups           | 463     |1982
+[HII](#HII)    | Herschel II                                | various                 | 400     |1997
 [IC](#IC)      | Index Catalogue                            | various                 | 5386    |1895 - 1908
 [King](#King)  | King                                       | open clusters           |         |
 [LBN](#LBN)    | Lynds                                      | galactic nebula         |         |1965
@@ -335,15 +336,23 @@ The original Arp Atlas of Peculiar Galaxies is reproduced on [Caltech's Level 5]
 
 
 
-
-
-### Galaxy Clusters  <a name="Galaxy Clusters"></a>  [:arrow_up_small:](#top)
+### Galaxy Groups and Clusters  <a name="Galaxy Clusters"></a>  [:arrow_up_small:](#top)
 
 ####AGC: Abell Catalog of rich clusters of galaxies <a name="AGC"></a>
 > This catalogue is the best known work of George O. Abell. The original catalogue of 1958 listed 2712 rich clusters of at galaxies, found during the first Palomar Observatory Sky Survey on plates taken with the 48" Schmidt telescope. The catalog was subsequently extended to include clusters at the southern hemisphere, collected from a survey of UK 1.2m Schmidt telescope and now includes 4073 galaxy clusters with at least 30 members.
 
 * Bibcode (1958): [1958ApJS....3..211A](http://adsabs.harvard.edu/abs/1958ApJS....3..211A)
 * Bibcode (1989): [1989ApJS...70....1A](http://adsabs.harvard.edu/abs/1989ApJS...70....1A)
+
+
+####HCG: Hickson's Compact Groups of Galaxies <a name="HCG"></a>
+Paul Hickson published data on 463 galaxies in 100 compact groups of galaxies that were identified by a systematic search of the Palomar Observatory Sky Survey red prints. Each group contains four or more galaxies, has an estimated mean surface brightness brighter than 26.0 magnitude per arcsec^2 and are isolated from other galaxies.
+
+* Bibcode (1982): [1982ApJ...255..382H](http://adsabs.harvard.edu/abs/1982ApJ...255..382H)
+* Bibcode (1989): [1989ApJS...70..687H](http://adsabs.harvard.edu/abs/1989ApJS...70..687H)
+* Bibcode (1991): [1991ApJ...380...30M](http://adsabs.harvard.edu/abs/1991ApJ...380...30M)
+* Bibcode (1992): [1992ApJ...399..353H](http://adsabs.harvard.edu/abs/1992ApJ...399..353H)
+* Bibcode (1994): [1994ApJ...427..684M](http://adsabs.harvard.edu/abs/1994ApJ...427..684M)
 
 
 ## Non-visual Catalogues  <a name="Non-visual Catalogues"></a>  [:arrow_up_small:](#top)
