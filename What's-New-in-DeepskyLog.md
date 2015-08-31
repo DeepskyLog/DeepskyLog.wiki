@@ -1,3 +1,7 @@
+# What's new in DeepskyLog 5.0.1?
+
+DeepskyLog 5.0.1 will calculate the magnification automatically when entering a new observation. You only need to select your telescope, eyepiece and (eventually) lens.
+
 # What's new in DeepskyLog 5.0?
 
 DeepskyLog 5.0 was released August 28, 2015. Focus in DeepskyLog 5.0 was on the new layout. However, a lot of new functionalities were also added.
