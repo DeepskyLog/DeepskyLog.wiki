@@ -30,13 +30,13 @@ In addition to astronomical catalogues, DeepskyLog includes some popular observi
 
 Catalogue      | Full Name                                  | Primary type of objects | Objects | Published
 -------------- | -------------------                        | ----------------------- | ------- |----------
-[Abell](#Abell)| Abell                                      | planetary nebula        | 86      |1966
-[ADS](#ADS)    | Aitken New General Catalogue of double stars | double stars          | 17180   |1932
-[AG](#AG)      | Astronomische Gesellschaft Katalog      | stars                   | 183145  |1890, 1951, 1975
-[AGC](#AGC)    | Abell Catalog of Rich Clusters of Galaxies | galaxy clusters         | 4073    |1958, 1989
+[Abell](#Abell)| Abell                                      | planetary nebulae       | 86      |1966
+[ADS](#ADS)    | Aitken New General Catalogue of double stars | double stars          | 17.180   |1932
+[AG](#AG)      | Astronomische Gesellschaft Katalog      | stars                   | 183.145  |1890, 1951, 1975
+[AGC](#AGC)    | Abell Catalog of Rich Clusters of Galaxies | galaxy clusters         | 4.073    |1958, 1989
 [Arp](#Arp)    | Arp Atlas of peculiar galaxies             | galaxies                | 338     |1966
-[ASCC](#ASCC)  | Galactic open clusters from the ASCC       | open clusters           | 130     |2005
-[B](#B)        | Barnard                                    | dark nebula             | 369     |1927
+[ASCC](#ASCC)  | All-Sky Compiled Catalogue | open clusters | 130 |2005
+[B](#B)        | Barnard                                    | dark nebulae            | 369     |1927
 [Bark](#Bark)  | Barkhatova                                 | open clusters           |         |1927
 [Basel](#Basel)| Basel                                      | open clusters           | 20      |1971
 [Berk](#Berk)  | Berkeley                                   | open clusters           | 104     |1958
@@ -44,39 +44,39 @@ Catalogue      | Full Name                                  | Primary type of ob
 [Bl](#Bl)      | Blanco                                     | open clusters           |         | 
 [Bo](#Bo)      | Bochum                                     | open clusters           |         |
 [C](#C)        | Caldwell                                   | various                 |109      |1995
-[Ced](#Ced)    | Cederblad                                  | galactic nebula         |         |1946
-[CGCG](#CGCG)  | Catalogue of Galaxies and Clusters of Galaxies | galaxies, galaxy clusters| 29418 |1961-1968
+[Ced](#Ced)    | Cederblad                                  | galactic nebulae        |         |1946
+[CGCG](#CGCG)  | Catalogue of Galaxies and Clusters of Galaxies | galaxies, galaxy clusters| 29.418 |1961-1968
 [Cr](#Cr)      | Collinder                                  | open clusters           | 471     |1931
 [Cz](#Cz)      | Czernik                                    | open clusters           | 45      |1966
 [Do](#Do)      | Dolidze                                    | open clusters           | 57      |1966
 [DoDz](#DoDz)  | Dolidze/Dzimselejsvili                     | open clusters           | 11      |
-[DWB](#DWB)    | Dickel, Wendker, Bieritz                   | galactic nebula         | 193     |1969
-[ESO](#ESO)    | ESO / Uppsala survey of the ESO (B) Atlas  | galaxies, plan. neb, clusters | 18000 |1974 - 1981
+[DWB](#DWB)    | Dickel, Wendker, Bieritz                   | galactic nebulae        | 193     |1969
+[ESO](#ESO)    | ESO / Uppsala survey of the ESO (B) Atlas  | galaxies, planetary nebulae, clusters | 18.000 |1974 - 1981
 [Fr](#Fr)      | Frolov                                     | open clusters           |         |
 [G](#G)        | Globular Clusters from the Atlas of the Andromeda Galaxy | globular clusters | 355| 1981 - 1983
 [H](#H)        | Harvard                                    | open clusters           |         |
 [H400](#H400)  | Herschel 400                               | various                 | 400     |1980
 [HCG](#HCG)    | Hickson's Compact Groups of Galaxies       | galaxy groups           | 463     |1982
 [HII](#HII)    | Herschel II                                | various                 | 400     |1997
-[IC](#IC)      | Index Catalogue                            | various                 | 5386    |1895 - 1908
+[IC](#IC)      | Index Catalogue                            | various                 | 5.386   |1895 - 1908
 [King](#King)  | King                                       | open clusters           |         |
-[LBN](#LBN)    | Lynds                                      | galactic nebula         |         |1965
-[LDN](#LDN)    | Lynds                                      | dark nebula             | 1802    |1962
+[LBN](#LBN)    | Lynds                                      | galactic nebulae        |         |1965
+[LDN](#LDN)    | Lynds                                      | dark nebulae            | 1.802   |1962
 [M](#M)        | Messier                                    | various                 | 110     |1774 - 1781
 [Mel](#Mel)    | Melotte                                    | open clusters           |         |
-[Mi](#Mi)      | Minkowski                                  | galactic nebula         |         |1946 - 1948
+[Mi](#Mi)      | Minkowski                                  | galactic nebulae        |         |1946 - 1948
 [Mrk](#Mrk)    | Markarian                                  | open clusters           |         |
-[NGC](#NGC)    | New General Catalog                        | various                 | 7480    |1888
+[NGC](#NGC)    | New General Catalog                        | various                 | 7.480   |1888
 [Pismis](#Pismis)| Pismis                                   | open clusters           |         |
 [Roslund](#Roslund)| Roslund                                | open clusters           |         |
 [Ru](#Ru)      | Ruprecht                                   | open clusters           | 116     |1966
-[Sh2](#Sh2)    | Sharpless                                  | galactic nebula         | 313     |1959
-[Simeis](#Simeis)| Simeis                                   | emission nebula         | 306     |1955
+[Sh2](#Sh2)    | Sharpless                                  | galactic nebulae        | 313     |1959
+[Simeis](#Simeis)| Simeis                                   | emission nebulae        | 306     |1955
 [Stock](#Stock)| Stock                                      | open clusters           | 24      |1956 - 1970
 [Ter](#Ter)    | Terzan                                     | globular clusters       | 11      |1966 - 1971
 [Tom](#Tom)    | Tombaugh                                   | open clusters           | 5       |1938
 [Tr](#Tr)      | Trümpler                                   | open clusters           | 37      |1930
-[UGC](#UGC)    | Uppsala General Catalogue of galaxies      | galaxies                | 12921   |1973
+[UGC](#UGC)    | Uppsala General Catalogue of galaxies      | galaxies                | 12.921  |1973
 [vdBC](#vdB)   | van den Bergh                              | stars with nebulosity   | 158     |1966
 
 ## Popular Catalogues <a name="Popular Catalogues"></a>  [:arrow_up_small:](#top)
@@ -211,12 +211,6 @@ Catalogue      | Full Name                                  | Primary type of ob
 
 ####Biur: Biurakan  <a name="Biur"></a>  [:arrow_up_small:](#top)
 > Catalogue of 13 open clusters listed in 1959 - 1960 by the Biurakan Astrophysical Observatory in Armenia. B.E. Markarian is amoung this institute's most famous astronomers. Biur 6 seems to be unrecorded.
-
-
-####ASCC: Galactic open clusters from the All-Sky Compiled Catalogue <a name="ASCC"></a>
-> List of 130 open clusters, found in the All-Sky Compiled Catalogue of 2.5 million stars (ASCC-2.5). The lists contains 109 new open clusters, and confirmed 21 others.
-
-* Bibcode (2005): [2005A&A...440..403K](http://adsabs.harvard.edu/cgi-bin/bib_query?2005A&A...440..403K)
 
 
 ####Cr: Collinder <a name="Cr"></a>
