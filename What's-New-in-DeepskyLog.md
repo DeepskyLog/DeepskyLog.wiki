@@ -1,16 +1,16 @@
-# What's new in DeepskyLog 5.0.4?
+# DeepskyLog 5.0.4?
 
 Version 5.0.4 fixes some issues when using DeepskyLog on iPads. See issue [#442](https://github.com/DeepskyLog/DeepskyLog/issues/442).
 
-# What's new in DeepskyLog 5.0.3?
+# DeepskyLog 5.0.3?
 
 + Page number didn't reset when changing lists. This is fixed now. See issue [#454](https://github.com/DeepskyLog/DeepskyLog/issues/454).
 
-# What's new in DeepskyLog 5.0.2?
+# DeepskyLog 5.0.2?
 
 DeepskyLog 5.0.2 will calculate the magnification automatically when entering a new observation. You only need to select your telescope, eyepiece and (eventually) lens. See issue [#407](https://github.com/DeepskyLog/DeepskyLog/issues/407).
 
-# What's new in DeepskyLog 5.0.1?
+# DeepskyLog 5.0.1?
 + This version fixes makes sure the correct css file is loaded the first time you visit DeepskyLog 5.0. The strange blue background of DeepskyLog should not be seen again. See issue [#443](https://github.com/DeepskyLog/DeepskyLog/issues/443).
 
 # What's new in DeepskyLog 5.0?
