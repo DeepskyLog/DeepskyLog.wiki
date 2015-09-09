@@ -1,6 +1,6 @@
 # What's new in DeepskyLog 5.0.4?
 
-Version 5.0.4 fixes some issues when using DeepskyLog on iPads.
+Version 5.0.4 fixes some issues when using DeepskyLog on iPads. See issue #442.
 
 # What's new in DeepskyLog 5.0.1?
 
