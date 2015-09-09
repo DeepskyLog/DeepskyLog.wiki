@@ -1,3 +1,7 @@
+# What's new in DeepskyLog 5.0.4?
+
+Version 5.0.4 fixes some issues when using DeepskyLog on iPads.
+
 # What's new in DeepskyLog 5.0.1?
 
 DeepskyLog 5.0.1 will calculate the magnification automatically when entering a new observation. You only need to select your telescope, eyepiece and (eventually) lens.
