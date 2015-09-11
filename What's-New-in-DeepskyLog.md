@@ -69,3 +69,80 @@ DeepskyLog 5.0 changes the way you work with observing sites.
 DeepskyLog 5.0 adds awards, implemented as DeepskyLog stars. Collect DeepskyLog stars by logging observations of the Messier, Herschel-400, Herschel-II objects and by drawing them!
 
 ![The new DeepskyLog awards](https://github.com/DeepskyLog/Documents/blob/master/Images/Release%20Notes/5.0/DeepskyLogStars.png)
+
+
+h1. DeepskyLog 4.3 released!
+
+DeepskyLog 4.3 was released on January 19, 2012. 
+
+h2. What's new in DeepskyLog 4.3
+
+h3. HTML 5 
+
+DeepskyLog 4.3 uses HTML 5. At this moment, this change is minor for the users, but in later versions, more and more HTML 5 features will be used. 
+However, some small changes are already visible in DeepskyLog 4.3. The pictures show how the new quick pick bar looks like (look for the cross to erase the search field!) and how nice error messages are displayed when a wrong value is entered in one of the forms. These changes are only visible in a recent, modern browser.
+Expect more changes showing the power of HTML 5 in DeepskyLog 4.4 and later!
+
+!http://www.distant-targets.be/files/DSL/images/dsl43-1.png!
+!http://www.distant-targets.be/files/DSL/images/dsl43-2.jpg!
+
+h3. Google translate integration
+
+Are you interested in the descriptions of observers who logged their observations in a language you don't understand? Google translate is integrated in DeepskyLog 4.3 to help you. 
+When you see a description of an observation which is not in your language, a 'Translate'-button appears. Clicking this button, translates this observation. This translation will not be perfect, but most of the time, it will be good enough to understand.
+Thanks to this feature, native English (or French, German, even Icelandic) speakers can understand the 43000 observation which have a description in Dutch.
+
+!http://www.distant-targets.be/files/DSL/images/dsl43-3.jpg!
+!http://www.distant-targets.be/files/DSL/images/dsl43-4.jpg!
+
+h3. OpenAstronomyLog 2.1 compatibility
+
+DeepskyLog 4.3 is fully compatible with openAstronomyLog 2.1 (OAL 2.1). This makes it possible to exchange observations between different applications (Eye&Telescope, Observation Manager and DeepskyLog). 
+OAL 2.1 makes it possible to add pictures to the sessions. This can be a picture of the place where you observed, your observing buddies or an image of the night sky at the session location.
+
+!http://www.distant-targets.be/files/DSL/images/dsl43-5.jpg!
+!http://www.distant-targets.be/files/DSL/images/dsl43-6.jpg!
+
+h3. Nicer way to display images
+
+Whenever you click on an image in DeepskyLog, DeepskyLog shows the image in a nice frame.
+
+!http://www.distant-targets.be/files/DSL/images/dsl43-7.jpg!
+!http://www.distant-targets.be/files/DSL/images/dsl43-8.jpg!
+
+h3. Double stars
+
+We worked on the object database for DeepskyLog 4.3. We included double stars from the constellations Auriga, Cepheus, Cetus, Eridanus, Gemini, Canis Minor and Orion. More constellations will follow soon! We also checked the coordinates of all Abell planetary nebulae.
+In fact, we are always working on the object database! You don't have to wait for a new release to enjoy the database changes.
+
+h3. Image catalogs
+
+DeepskyLog is a very powerful tool, where you can create personalized atlasses and image catalogs.
+However, making your own image catalog is time consuming. To help you, we created some interesting image catalogs and made them available for download. They are very useful for telescopes with a goto system, where the goto system guides you to the neighbourhood of the object. Using the images, it is very easy to find the final object.
+In DeepskyLog 4.3, we ship an image catalog for the Abell planetary nebulae and catalogs with all deepsky objects of the constellations which are visible from mid-northern latitudes.
+
+!http://www.distant-targets.be/files/DSL/images/dsl43-9.jpg!
+
+h3. Observer statistics
+
+In DeepskyLog 4.3, you can see interesting graphs showing the number of observations someone did over the years and showing the number of objects of a certain type observed.
+
+!http://www.distant-targets.be/files/DSL/images/dsl43-10.jpg!
+!http://www.distant-targets.be/files/DSL/images/dsl43-11.jpg!
+
+h3. Generate your own deep-sky atlas!
+
+DeepskyLog has an option to create your own deep-sky atlas! 
+The overview atlas has pages of 20 degrees, and shows stars to magnitude 8, the lookup atlas has pages of 10 degrees, and shows stars to magnitude 11 and the detail atlas has pages of 5 degrees, and shows stars to magnitude 14.
+The atlases are personalized, showing which objects you have already seen and drawn and showing which objects someone else in DeepskyLog has already seen.
+
+!http://www.distant-targets.be/files/DSL/images/dsl43-12.jpg!
+!http://www.distant-targets.be/files/DSL/images/dsl43-13.jpg!
+!http://www.distant-targets.be/files/DSL/images/dsl43-14.jpg!
+
+h3. New menu bar
+
+DeepskyLog 4.3 has a new menu bar, just like a desktop application. This menu bar makes sure that there is more space for the menu with the observing lists when you are logged in. This menu also make DeepskyLog easier to use with small resolution computers.
+
+!http://www.distant-targets.be/files/DSL/images/dsl43-15.jpg!
+!http://www.distant-targets.be/files/DSL/images/dsl43-16.jpg!
