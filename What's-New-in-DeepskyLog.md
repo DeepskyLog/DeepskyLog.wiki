@@ -4,7 +4,7 @@
 + Fix the sidebar. When scrolling down, the sidebar will no longer move out of the page. 
 + Only show the logo the first time an observer visits the home page after a new version of DeepskyLog is available.
 + Add a link to the What's new page when clicking on the DeepskyLog logo.
-+ Add tooltips to the icons
++ Add tooltips to the icons.
 
 See issues [#303](https://github.com/DeepskyLog/DeepskyLog/issues/303), [#304](https://github.com/DeepskyLog/DeepskyLog/issues/304), [#355](https://github.com/DeepskyLog/DeepskyLog/issues/355) and [#446](https://github.com/DeepskyLog/DeepskyLog/issues/446).
 
