@@ -1,3 +1,10 @@
+# DeepskyLog 5.0.8
+
++ Make it possible for observers which are not logged in to change the date.
++ Make it possible for observers which are not logged in to use observing lists.
+
+See issue [#376](https://github.com/DeepskyLog/DeepskyLog/issues/376).
+
 # DeepskyLog 5.0.7
 
 + Made the sidebar cleaner.
