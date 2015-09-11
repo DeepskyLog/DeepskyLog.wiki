@@ -2,6 +2,7 @@
 
 + Added link to the What's New page.
 + Move all documentation to GitHub.
+See issue [#471](https://github.com/DeepskyLog/DeepskyLog/issues/471).
 
 # DeepskyLog 5.0.5
 
