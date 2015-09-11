@@ -1,3 +1,8 @@
+# DeepskyLog 5.0.6
+
++ Added link to the What's New page.
++ Move all documentation to GitHub.
+
 # DeepskyLog 5.0.5
 
 Version 5.0.5 makes sorting on 'Max altitude' and 'Highest altitude' work again. See issue [#451](https://github.com/DeepskyLog/DeepskyLog/issues/451).
