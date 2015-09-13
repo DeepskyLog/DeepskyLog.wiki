@@ -34,6 +34,8 @@ Catalogue      | Full Name                                  | Primary type of ob
 [ADS](#ADS)    | Aitken New General Catalogue of double stars | double stars          | 17.180   |1932
 [AG](#AG)      | Astronomische Gesellschaft Katalog      | stars                   | 183.145  |1890, 1951, 1975
 [AGC](#AGC)    | Abell Catalog of Rich Clusters of Galaxies | galaxy clusters         | 4.073    |1958, 1989
+[Alessi](#Alessi)   |  |   |
+[Alessi-Teutsch](#Alessi)   |  |   |
 [Arp](#Arp)    | Arp Atlas of peculiar galaxies             | galaxies                | 338     |1966
 [ASCC](#ASCC)  | All-Sky Compiled Catalogue | open clusters | 130 |2005
 [B](#B)        | Barnard                                    | dark nebulae            | 369     |1927
@@ -81,6 +83,9 @@ Catalogue      | Full Name                                  | Primary type of ob
 [Tr](#Tr)      | Trümpler                                   | open clusters           | 37      |1930
 [UGC](#UGC)    | Uppsala General Catalogue of galaxies      | galaxies                | 12.921  |1973
 [vdBC](#vdB)   | van den Bergh                              | stars with nebulosity   | 158     |1966
+[2MASX](#2MASX) |   |   |   |
+[3C](#3C) |   |   |   |
+
 
 ## Popular Catalogues <a name="Popular Catalogues"></a>  [:arrow_up_small:](#top)
 
@@ -187,6 +192,14 @@ Catalogue      | Full Name                                  | Primary type of ob
 
 
 ### Open clusters <a name="Open Clusters"></a>  [:arrow_up_small:](#top)
+
+####Alessi: <a name="Alessi"></a>
+
+
+
+* Bibcode: [2002A%26A...389..871D](http://adsabs.harvard.edu/abs/2002A%26A...389..871D)
+* Bibcode: [2003A&A...410..565A](http://adsabs.harvard.edu/abs/2003A%26A...410..565A)
+* [Online Catalogue of optically visible clusters and candidates](http://www.wilton.unifei.edu.br/ocdb/)
 
 ####ASCC: Galactic open clusters from the All-Sky Compiled Catalogue <a name="ASCC"></a>
 > List of 130 open clusters, found in the All-Sky Compiled Catalogue of 2.5 million stars (ASCC-2.5). The lists contains 109 new open clusters, and confirmed 21 others.
