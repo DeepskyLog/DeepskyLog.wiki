@@ -342,6 +342,8 @@ The original Arp Atlas of Peculiar Galaxies is reproduced on [Caltech's Level 5]
 ####HCG: Hickson's Compact Groups of Galaxies <a name="HCG"></a>
 Paul Hickson published data on 463 galaxies in 100 compact groups of galaxies that were identified by a systematic search of the Palomar Observatory Sky Survey red prints. Each group contains four or more galaxies, has an estimated mean surface brightness brighter than 26.0 magnitude per arcsec^2 and are isolated from other galaxies.
 
+The full atlas of compact groups can be found in Bibcode [1993ApL....29....1H](http://cdsads.u-strasbg.fr/cgi-bin/nph-bib_query?1993ApL....29....1H&db_key=AST&nosetcookie=1). Other original references are:
+
 * Bibcode (1982): [1982ApJ...255..382H](http://adsabs.harvard.edu/abs/1982ApJ...255..382H)
 * Bibcode (1989): [1989ApJS...70..687H](http://adsabs.harvard.edu/abs/1989ApJS...70..687H)
 * Bibcode (1991): [1991ApJ...380...30M](http://adsabs.harvard.edu/abs/1991ApJ...380...30M)
