@@ -3,7 +3,7 @@
 
 Deep sky objects are identified by their index number in one or more astronomical catalogues. Classic catalogues like those from Charles Messier (M) or Dreyer's New General Catalogue (NGC) were based on visual observation and list a variety of object types, including some of the most famous objects in the sky.
 
-Now, many more astronomical catalogues exist that usually are the result of an astronomical survey dedicated to specific types of objects. These surveys were no longer made by visual observation and some of these surveys may list objects that cannot even be detected with optical telescopes. Such objects may only be included in DeepskyLog if their visual counterpart is visible. Many objects are listed in several catalogues, and DeepskyLog can identify an object by any of these catalogue entries.
+Now, many more astronomical catalogues exist that usually are the result of an astronomical survey dedicated to specific types of objects. These surveys were no longer made by visual observation and some of these surveys may list objects that cannot even be detected with optical telescopes. DeepskyLog can identify an object by its index number in the most commonly used catalogues.
 
 In addition to astronomical catalogues, DeepskyLog includes some popular observing programs like Caldwell or the Herschel 400 as 'catalogues', as well as objects named after their discover.
 
@@ -66,9 +66,12 @@ Catalogue      | Full Name                                  | Primary type of ob
 [Mel](#Mel)    | Melotte                                    | open clusters           |         |
 [Mi](#Mi)      | Minkowski                                  | galactic nebulae        |         |1946 - 1948
 [Mrk](#Mrk)    | Markarian                                  | open clusters           |         |
-[NGC](#NGC)    | New General Catalog                        | various                 | 7.480   |1888
+[NGC](#NGC)    | New General Catalogue                      | various                 | 7.480   |1888
+[Pal](#Pal)    | Palomar Globular Clusters               | globular clusters    | 15 | 
+[PGC](#PGC)    | Principal Galaxies Catalogue               | galaxies                | 983.261 | 1989, 2003
 [Pismis](#Pismis)| Pismis                                   | open clusters           |         |
-[Roslund](#Roslund)| Roslund                                | open clusters           |         |
+[Rose](#Rose)  | Rose catalogue of southern clusters of galaxies | galaxy clusters |124|1976
+[Roslund](#Roslund)| Roslund                                | open clusters           | 7       |1930
 [Ru](#Ru)      | Ruprecht                                   | open clusters           | 116     |1966
 [Sh2](#Sh2)    | Sharpless                                  | galactic nebulae        | 313     |1959
 [Simeis](#Simeis)| Simeis                                   | emission nebulae        | 306     |1955
@@ -235,6 +238,12 @@ Catalogue      | Full Name                                  | Primary type of ob
 > Follow-up list to the Dolidze list (see Do), made by russian astronomers Madona V. Dolidze and G. N. Dzhimshelejshvili  It contains 11 additional clusters.
 
 
+####Roslund <a name="Roslund">
+> As a by-product of a survey of stars of high luminosity in the northern Milky Way, Curt Roslund of the Warner and Swasey Observatory published a list of 7 new clusters, all located in a small region in Cygnus, Sagittarius and Vulpecula.
+
+* Bibcode (1960): [1960PASP...72..205R] http://adsabs.harvard.edu/abs/1960PASP...72..205R
+
+
 ####Ru: Ruprecht <a name="Ru">
 > Czech astronomer Jaroslav Ruprecht was appointed by the International Astronomical Union to gather all available information about OB associations and publish a definitive list. He gathered information from several observatories, classified all known clusters in the Trumpler's system and concluded that 852 objects were very probably real open clusters, while doubting the reality of 116 other objects. Within this catalogue there are 176 new open clusters:  the majority being unique objects, not listed before his publication.
 
@@ -283,6 +292,9 @@ of astronomical instruments now being in Chile.
 * The full Atlas of the Andromeda Galaxy is reproduced on [Caltech's level 5](https://ned.ipac.caltech.edu/level5/ANDROMEDA_Atlas/frames.html).
 * Bibcode: [1981aag..book.....H](http://adsabs.harvard.edu/abs/1981aag..book.....H) and [1983PASP...95...20H](http://adsabs.harvard.edu/abs/1983PASP...95...20H)
 
+#### Pal: Palomar Globular Clusters <a name="Pal"></a>
+The Palomar Clusters were discovered on the plates of the Palomar Observatory Sky Survey. They were catalogued by George Abell but naming them Palomar should probably be credited to Helen Sawyer Hogg. The initial list included just 13 clusters with Pal 14 and Pal 15 added later.
+
 
 
 
@@ -321,6 +333,9 @@ The original Arp Atlas of Peculiar Galaxies is reproduced on [Caltech's Level 5]
 (part VIII): [1981A%26AS...43..307L](http://adsabs.harvard.edu/abs/1981A%26AS...43..307L); 
 (part IX): [1981A%26AS...46..311L](http://adsabs.harvard.edu/abs/1981A%26AS...46..311L)
 
+####PGC: Principal Galaxy Catalogue   <a name="PGC"></a>
+> Initially published by Georges Paturel (Observatory of Lyon), Lucie Bottinelli, Lucienne Gouguenheim and Pascal Fouqué (Observatory of Parijs), containing detailed data on 73.197 objects. The PGC was the basis for the LEDA (Lyon-Meudon extragalactic database). In 2003, the PGC was extended to include 983.261 galaxies brighter than magnitude 18 and included in the HyperLeda database.
+
 
 ####UGC: Uppsala General Catalogue of Galaxies  <a name="UGC"></a>
 > A survey of 12.921 galaxies completed by Peter Nilson of the Swedish Uppsala observatory in 1973, mainly based on Palomar Sky Survey prints. It was designed to be essentially complete to the limiting diameter 1'.0 on the blue prints; it also includes all galaxies to the limiting apparent magnitude 14.5 (even those smaller than 1`.0) in the Catalogue of Galaxies and of Clusters of Galaxies (CGCG) and covers the northern hemisphere (above declination -2,5°).
@@ -349,6 +364,12 @@ The full atlas of compact groups can be found in Bibcode [1993ApL....29....1H](h
 * Bibcode (1991): [1991ApJ...380...30M](http://adsabs.harvard.edu/abs/1991ApJ...380...30M)
 * Bibcode (1992): [1992ApJ...399..353H](http://adsabs.harvard.edu/abs/1992ApJ...399..353H)
 * Bibcode (1994): [1994ApJ...427..684M](http://adsabs.harvard.edu/abs/1994ApJ...427..684M)
+
+
+####R: Rose catalogue of southern clusters of galaxies <a name="Rose"></a>
+> In 1976, J.A. Rose from Yale University Observatory published a catalogue of 124 probable rich clusters of galaxies in selected areas around the south galactic pole? The clusters were found on the blue plates of the Yale-Colombia proper motion programme, and was part of a programme to locate southern peculiar and interacting galaxies and compact groups of galaxies in addition to rich clusters of galaxies. 
+
+* Bibcode: [1976A%26AS...23..109R] (http://adsabs.harvard.edu/abs/1976A%26AS...23..109R)
 
 
 ## Non-visual Catalogues  <a name="Non-visual Catalogues"></a>  [:arrow_up_small:](#top)
