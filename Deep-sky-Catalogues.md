@@ -3,9 +3,9 @@
 
 Deep sky objects are identified by their index number in one or more astronomical catalogues. Classic catalogues like those from Charles Messier (M) or Dreyer's New General Catalogue (NGC) were based on visual observation and list a variety of object types, including some of the most famous objects in the sky.
 
-Now, many more astronomical catalogues exist that usually are the result of an astronomical survey dedicated to specific types of objects. These surveys were no longer made by visual observation and some of these surveys may list objects that cannot even be detected with optical telescopes. DeepskyLog can identify an object by its index number in the most commonly used catalogues.
+Now, many more astronomical catalogues exist that usually are the result of an astronomical survey dedicated to specific types of objects. These surveys were no longer made by visual observation and some of these surveys may list objects that cannot even be detected with optical telescopes. DeepskyLog aims to identify objects for visual observation by their index number in the catalogues most commonly used in amateur astronomy.
 
-In addition to astronomical catalogues, DeepskyLog includes some popular observing programs like Caldwell or the Herschel 400 as 'catalogues', as well as objects named after their discover.
+In addition to astronomical catalogues, DeepskyLog includes some popular observing programs like Caldwell or the Herschel 400 as 'catalogues', as well as objects named after their discoverer.
 
 
 [Alphabetical Listing](#Alphabetical Listing) |
@@ -26,11 +26,11 @@ In addition to astronomical catalogues, DeepskyLog includes some popular observi
 
 ***
 
-## Alphabetical Listing <a name="Alphabetical Listing"></a>  [:arrow_up_small:](#top)
+## Alphabetical Listing <a name="Alphabetical Listing"></a>
 
 Catalogue      | Full Name                                  | Primary type of objects | Objects | Published
 -------------- | -------------------                        | ----------------------- | ------- |----------
-[Abell](#Abell)| Abell                                      | planetary nebulae       | 86      |1966
+[Abell](#Abell)| Abell Catalog of planetary nebula          | planetary nebulae       | 86      |1966
 [ADS](#ADS)    | Aitken New General Catalogue of double stars | double stars          | 17.180   |1932
 [AG](#AG)      | Astronomische Gesellschaft Katalog      | stars                   | 183.145  |1890, 1951, 1975
 [AGC](#AGC)    | Abell Catalog of Rich Clusters of Galaxies | galaxy clusters         | 4.073    |1958, 1989
@@ -38,65 +38,66 @@ Catalogue      | Full Name                                  | Primary type of ob
 [Alessi-Teutsch](#Alessi)   |  |   |
 [Arp](#Arp)    | Arp Atlas of peculiar galaxies             | galaxies                | 338     |1966
 [ASCC](#ASCC)  | All-Sky Compiled Catalogue | open clusters | 130 |2005
-[B](#B)        | Barnard                                    | dark nebulae            | 369     |1927
+[B](#B)        | Barnard Catalogue of 369 Dark Objects in the Sky | dark nebulae            | 369     |1927
 [Bark](#Bark)  | Barkhatova                                 | open clusters           |         |1927
-[Basel](#Basel)| Basel                                      | open clusters           | 20      |1971
-[Berk](#Berk)  | Berkeley                                   | open clusters           | 104     |1958
-[Biur](#Biur)  | Biurakan                                   | open clusters           | 13      |1959 - 1960
+[Basel](#Basel)| Basel Astronomical Institute catalogue     | open clusters           | 20      |1971
+[Berk](#Berk)  | Berkeley Open Cluster Catalogue            | open clusters           | 104     |1958
+[Biur](#Biur)  | Biurakan Astrophysical Observatory Catalogue | open clusters           | 13      |1959 - 1960
 [Bl](#Bl)      | Blanco                                     | open clusters           |         | 
 [Bo](#Bo)      | Bochum                                     | open clusters           |         |
-[C](#C)        | Caldwell                                   | various                 |109      |1995
-[Ced](#Ced)    | Cederblad                                  | galactic nebulae        |         |1946
+[C](#C)        | Caldwell list                              | various                 |109      |1995
+[Ced](#Ced)    | Cederblad catalogue of bright diffuse nebula | galactic nebulae        |         |1946
 [CGCG](#CGCG)  | Catalogue of Galaxies and Clusters of Galaxies | galaxies, galaxy clusters| 29.418 |1961-1968
-[Cr](#Cr)      | Collinder                                  | open clusters           | 471     |1931
+[Cr](#Cr)      | Per Collinder's catalogue of open clusters | open clusters           | 471     |1931
 [Cz](#Cz)      | Czernik                                    | open clusters           | 45      |1966
 [Do](#Do)      | Dolidze                                    | open clusters           | 57      |1966
 [DoDz](#DoDz)  | Dolidze/Dzimselejsvili                     | open clusters           | 11      |
-[DWB](#DWB)    | Dickel, Wendker, Bieritz                   | galactic nebulae        | 193     |1969
+[DWB](#DWB)    | Dickel, Wendker, Bieritz: The Cygnus X region  | galactic nebulae        | 193     |1969
 [ESO](#ESO)    | ESO / Uppsala survey of the ESO (B) Atlas  | galaxies, planetary nebulae, clusters | 18.000 |1974 - 1981
 [Fr](#Fr)      | Frolov                                     | open clusters           |         |
 [G](#G)        | Globular Clusters from the Atlas of the Andromeda Galaxy | globular clusters | 355| 1981 - 1983
 [H](#H)        | Harvard                                    | open clusters           |         |
-[H400](#H400)  | Herschel 400                               | various                 | 400     |1980
+[H400](#H400)  | Herschel 400 observing program             | various                 | 400     |1980
 [HCG](#HCG)    | Hickson's Compact Groups of Galaxies       | galaxy groups           | 463     |1982
-[HII](#HII)    | Herschel II                                | various                 | 400     |1997
+[HII](#HII)    | Herschel II observing program              | various                 | 400     |1997
 [IC](#IC)      | Index Catalogue                            | various                 | 5.386   |1895 - 1908
 [King](#King)  | King                                       | open clusters           |         |
-[LBN](#LBN)    | Lynds                                      | galactic nebulae        |         |1965
-[LDN](#LDN)    | Lynds                                      | dark nebulae            | 1.802   |1962
+[LBN](#LBN)    | Lynds' catalogue of Bright Nebula          | galactic nebulae        |         |1965
+[LDN](#LDN)    | Lynds' catalogue of Dark Nebula            | dark nebulae            | 1.802   |1962
+[LEDA](#PGC)   | Lyon-Meudon Extragalactic Database: see PGC | galaxies               | 73.197   |1983
 [M](#M)        | Messier                                    | various                 | 110     |1774 - 1781
-[Mel](#Mel)    | Melotte                                    | open clusters           |         |
-[Mi](#Mi)      | Minkowski                                  | galactic nebulae        |         |1946 - 1948
+[Mel](#Mel)    | Melotte                                    | open and globular clusters | 245  |1915
+[Mi](#Mi)      | Minkowski's bright and planetary nebula    | galactic nebulae        |         |1946 - 1948
 [Mrk](#Mrk)    | Markarian                                  | open clusters           |         |
 [NGC](#NGC)    | New General Catalogue                      | various                 | 7.480   |1888
-[Pal](#Pal)    | Palomar Globular Clusters               | globular clusters    | 15 | 
+[Pal](#Pal)    | Palomar Globular Clusters                  | globular clusters       | 15 | 
 [PGC](#PGC)    | Principal Galaxies Catalogue               | galaxies                | 983.261 | 1989, 2003
 [Pismis](#Pismis)| Pismis                                   | open clusters           |         |
 [Rose](#Rose)  | Rose catalogue of southern clusters of galaxies | galaxy clusters |124|1976
 [Roslund](#Roslund)| Roslund                                | open clusters           | 7       |1930
 [Ru](#Ru)      | Ruprecht                                   | open clusters           | 116     |1966
-[Sh2](#Sh2)    | Sharpless                                  | galactic nebulae        | 313     |1959
-[Simeis](#Simeis)| Simeis                                   | emission nebulae        | 306     |1955
+[Sh2](#Sh2)    | Sharpless list of H-II regions             | galactic nebulae        | 313     |1959
+[Simeis](#Simeis)| Simeis observatory catalogue of emission nebula | emission nebulae | 306     |1955
 [Stock](#Stock)| Stock                                      | open clusters           | 24      |1956 - 1970
 [Ter](#Ter)    | Terzan                                     | globular clusters       | 11      |1966 - 1971
 [Tom](#Tom)    | Tombaugh                                   | open clusters           | 5       |1938
 [Tr](#Tr)      | Trümpler                                   | open clusters           | 37      |1930
 [UGC](#UGC)    | Uppsala General Catalogue of galaxies      | galaxies                | 12.921  |1973
 [vdBC](#vdB)   | van den Bergh                              | stars with nebulosity   | 158     |1966
-[2MASX](#2MASX) |   |   |   |
-[3C](#3C) |   |   |   |
+[2MASX](#2MASX)|   |   |   |
+[3C](#3C)      |   |   |   |
 
 
-## Popular Catalogues <a name="Popular Catalogues"></a>  [:arrow_up_small:](#top)
+## Popular Catalogues <a name="Popular Catalogues"></a>
 
-####M: Messier List <a name="M"></a>  [:arrow_up_small:](#top)
+####M: Messier List <a name="M"></a>
 > Charles Messier (26 June 1730 – 12 April 1817) was a French astronomer and comet hunter. Using a 100mm refractor in Paris, his discovered 13 comets, but he is more famous today for the catalogue he compiled of fixed diffuse objects that could be mistaken for comets. The first edition of Messier's catalogue was published in 1774 and contained 45 objects, including 28 objects that were previously observed by other astronomers (like M45: the Pleiades). His final version was published in 1781 and included 103 objects. However, in the 20th century observation of seven more objects was attributed to Messier or his assistant Pierrre Méchain, so these objects were added to the now-used Messier list of 110 objects.
 
 
-####C: Caldwell List <a name="C"></a>  [:arrow_up_small:](#top)
+####C: Caldwell List <a name="C"></a>
 > The Caldwell Catalogue is a popular summary list of 109 deep sky objects, copyrighted by Sir Patrick Moore and Sky and Telescope in 1995. The list was compiled as a complement to the Messier Catalogue, specifically intented for observation by amateur astronomers. It includes objects from both northern and southern hemisphere.
 
-####NGC: New General Catalogue of Nebulae and Clusters of Stars <a name="NGC"></a>  [:arrow_up_small:](#top)
+####NGC: New General Catalogue of Nebulae and Clusters of Stars <a name="NGC"></a>
 > The NGC is the direct successor to William Herschel's Catalogue of Nebulae and Clusters of Stars (CN), first published in 1786, and his son John Herschel's General Catalogue of Nebulae and Clusters of Stars (GC), published in 1864. The NGC was compiled by John Dreyer on request of the Royal Astronomical Society as a revised, corrected and enlarged version of these then-famous catalogs and was first published in 1888. It lists 7840 objects assembled from numerous reports of observations made with many and very different telescopes. Despite Dreyer's meticulous work, the original NGC had several errors, which were reviewed and corrected by the NGC/IC Project and published as the Revised NGC/IR (RNGC, RIC)
 
 * Bibcode (1888): [1888MmRAS..49....1D](http://adsabs.harvard.edu/abs/1888MmRAS..49....1D)
@@ -104,7 +105,7 @@ Catalogue      | Full Name                                  | Primary type of ob
 * Revised NGC/IC: [ngcic/rev2000](http://www.klima-luft.de/steinicke/ngcic/rev2000/Explan.htm)
 
 
-####IC: Index Catalogue <a name="IC"></a>  [:arrow_up_small:](#top)
+####IC: Index Catalogue <a name="IC"></a>
 > The first Index Catalogue summarised all new 'nebulae' of which locations and descriptions had been published from 1887 to 1894. The second Index Catalogue contained objects found in the years 1895 to 1907. Both Catalogues were published by John Dreyer as supplements to his NGC, adding an additional 5386 objects.
 
 * IC1 Bibcode (1895): [1895MmRAS..51..185D](http://adsabs.harvard.edu/abs/1895MmRAS..51..185D)
@@ -113,13 +114,13 @@ Catalogue      | Full Name                                  | Primary type of ob
 * Revised NGC/IC: [ngcic/rev2000](http://www.klima-luft.de/steinicke/ngcic/rev2000/Explan.htm)
 
 
-####H400: the Herschel 400 program <a name="H400"></a>  [:arrow_up_small:](#top)
+####H400: the Herschel 400 program <a name="H400"></a>
 > In 1980, the Ancient City Astronomy Club in St. Augustine, Florida, selected 400 Objects from William Herschel's catalogues of the late 1700's as an observing project after completion of the Messier List. The program is meant to be an advanced project for amateurs who already have a fair degree of deep-sky experience. The program has a few Messier objects in the listings, along with most of the brighter deep-sky objects that did not find their way into Messier's Catalog. However, beyond these few bright ones, the rest of the Herschel Program objects are faint and inconspicuous. Under good dark skies, you should be able to complete the program with a 6" telescope.
 
 * More info: [Astronomical League: Herschel 400](https://www.astroleague.org/al/obsclubs/herschel/h400lstc.html)
 
 
-####HII: the Herschel II program <a name="HII"></a>  [:arrow_up_small:](#top)
+####HII: the Herschel II program <a name="HII"></a>
 > This is an observing program created by the Astronomical League in 1997, and is considered to be the next level observing project after the Herschel 400 program. The 400 objects in this program are selected from William Herschel's catalogues and consist of 323 galaxies, 41 open clusters, 21 nebulae, 9 planetary nebula, 3 cluster-nebula, and 3 globular clusters. Most of the objects are between magnitude 11 and 13. While an 8" aperture scope under good dark skies will be able to do a good portion of the list, a 10" aperture scope or larger is generally needed to complete the whole program.
 
 * More info: [Astronomical League: Herschel II](https://www.astroleague.org/content/herschel-ii-introduction)
@@ -127,29 +128,29 @@ Catalogue      | Full Name                                  | Primary type of ob
 
 
 
-## Visual Catalogues <a name="Visual Catalogues"></a>  [:arrow_up_small:](#top)
+## Visual Catalogues <a name="Visual Catalogues"></a>
 
-### Galactic Nebula <a name="Galactic Nebula"></a>  [:arrow_up_small:](#top)
+### Galactic Nebula <a name="Galactic Nebula"></a>
 
-####Ced: Cederblad <a name="Ced"></a>  [:arrow_up_small:](#top)
+####Ced: Cederblad <a name="Ced"></a>
 > A Catalogue of bright diffuse Galactic nebulae compiled when investigating the spatial distribution and the geometrical properties of bright diffuse Galactic nebulae. It is a mostly complete compilation of the knowledge about bright galactic nebulae around 1945.
 
 * Bibcode (1946): [1946MeLu2.119....1C](http://adsabs.harvard.edu/abs/1946MeLu2.119....1C)
 
 
-####DWB: Dickel, Wendker, Bieritz: The Cygnus X Region <a name="DWB"></a>  [:arrow_up_small:](#top)
+####DWB: Dickel, Wendker, Bieritz: The Cygnus X Region <a name="DWB"></a>
 > A catalogue published in 1969 of 193 Hα emission nebula in the western half of the Cygnus X region. It contains positions, shapes and surface brightnesses in Hα of these nebulae. [Cygnus-X is one of the richest known regions of star formation in the Galaxy, located around Gamma Cygni (Sadr). Currently as many as 800 distinct H II regions are identified]
 
 * Bibcode (1969): [1969A%26A.....1..270D](http://adsabs.harvard.edu/abs/1969A%26A.....1..270D)
 
 
-####LBN: Lynds, Catalogue of Bright Nebula <a name="LBN"></a>  [:arrow_up_small:](#top)
+####LBN: Lynds, Catalogue of Bright Nebula <a name="LBN"></a>
 > A Catalogue of bright nebulae compiled in 1965 from a study of the red and blue, 48-inch Palomar Sky Survey  prints. The catalogue contains all bright diffuse objects which presumably belong to our Galaxy (as of 1965). An effort was made to exclude all known planetary nebula. The catalogue contains known supernova remnants, reflection nebula, and the standard H II emission nebula.
 
 * Bibcode (1965): [1965ApJS...12..163L](http://adsabs.harvard.edu/cgi-bin/bib_query?1965ApJS...12..163L)
 
 
-####Mi: Minkowski <a name="Mi"></a>  [:arrow_up_small:](#top)
+####Mi: Minkowski <a name="Mi"></a>
 > Rudolph Minkowski headed the National Geographic Society – Palomar Observatory Sky Survey, a photographic atlas of the entire northern sky (and down to declination -22°) up to magnitude 22. Starting in  1946, he published several lists of bright and planetary nebula. So Mi 1-92 ('Minkowski's footprint', a protoplanetary nebula) is the 92nd object in his first list.
 
 * Bibcode (1946):  [1946PASP...58..305M](http://adsabs.harvard.edu/abs/1946PASP...58..305M)
@@ -157,7 +158,7 @@ Catalogue      | Full Name                                  | Primary type of ob
 * Bibcode (1948):  [1948PASP...60..386M](http://adsabs.harvard.edu/abs/1948PASP...60..386M)
 
 
-####Sh2: Sharpless  <a name="Sh2"></a>  [:arrow_up_small:](#top)
+####Sh2: Sharpless  <a name="Sh2"></a>
 > A catalogue of 313 H II regions north of declination -27°, based on the National Geographic-Palomar Sky Atlas made with the 48-inch Schmidt telescope. The catalogue attempted to be complete and to exclude reflection nebulae on the basis of a comparison of the red and blue photographs. The original list of 1953 had 142 objects, which are also included in the final list of 1959.
 
 * Bibcode (1959): [1959ApJS....4..257S](http://adsabs.harvard.edu/abs/1959ApJS....4..257S)
@@ -169,14 +170,14 @@ Catalogue      | Full Name                                  | Primary type of ob
 * Bibcode (1955): 1955IzKry..15...11G](http://adsabs.harvard.edu/abs/1955IzKry..15...11G)
 
 
-####vdB: van den Bergh <a name="vdB"></a>  [:arrow_up_small:](#top)
+####vdB: van den Bergh <a name="vdB"></a>
 > A Catalogue of 158 stars north of -33° which are surrounded by reflection nebulosity visible on both the blue and red prints of the Palomar Sky Survey.
 
 * Bibcode (1966): [1966AJ.....71..990V](http://adsabs.harvard.edu/abs/1966AJ.....71..990V)
 
 
 
-### Dark Nebula <a name="Dark Nebula"></a>  [:arrow_up_small:](#top)
+### Dark Nebula <a name="Dark Nebula"></a>
 
 ####B: Barnard, catalogue of 369 Dark Objects in the Sky  <a name="B"></a>
 > Edward Emerson Barnard (1857 - 1923) was a gifted observational astronomer who discovered 15 comets. He was a pioneering astrophotographer, using amoung others the Yerkes 40" refractor. In 1916 he was the first to measure the high proper motion of a red-dwarf star that was subsequently named 'barnard star' in his honour. Following an early version published in 1919 with 182 objects,  Barnard's final list of dark nebula was published in 1927, 4 years after his death.
@@ -184,14 +185,14 @@ Catalogue      | Full Name                                  | Primary type of ob
 * Bibcode (1927): [1927Barn..C......0B](http://adsabs.harvard.edu/abs/1927Barn..C......0B)
 
 
-####LDN: Lynds, Catalogue of Dark Nebula  <a name="LDN"></a>  [:arrow_up_small:](#top)
+####LDN: Lynds, Catalogue of Dark Nebula  <a name="LDN"></a>
 > In 1962, Beverly T. Lynds published a catalogue of 1802 dark nebula using the National Geographic-Palomar Sky Atlas, located north of -33°. Lynds remarks that in some instances, it was very difficult to be certain that the density fluctuations of an emission nebula were actually caused by an absorbing cloud. Dark cloud catalogues don't fully compare.
 
 * Bibcode (1962): [1962ApJS....7....1L](http://adsabs.harvard.edu/cgi-bin/bib_query?1962ApJS....7....1L)
 
 
 
-### Open clusters <a name="Open Clusters"></a>  [:arrow_up_small:](#top)
+### Open clusters <a name="Open Clusters"></a>
 
 ####Alessi: <a name="Alessi"></a>
 
@@ -207,25 +208,25 @@ Catalogue      | Full Name                                  | Primary type of ob
 * Bibcode: [2005A&A...440..403K](http://adsabs.harvard.edu/cgi-bin/bib_query?2005A&A...440..403K)
 
 
-####Bark: Barkhatova  <a name="Bark"></a>  [:arrow_up_small:](#top)
+####Bark: Barkhatova  <a name="Bark"></a>
 > During his investigation of other open clusters, Russian astronomer Barkhatova identified additional clusters.
 
 * Bibcode (1958): [1958SvA.....2..410B](http://adsabs.harvard.edu/abs/1958SvA.....2..410B)
 
 
-####Basel: Basel  <a name="Basel"></a>  [:arrow_up_small:](#top)
+####Basel: Basel  <a name="Basel"></a>
 > Catalogue of 20 open clusters discovered at the Basel Astronomical Institute. Basel 1, 2, 3: Grubissich, C., 1965; Basel 4: Svolopoulos, S.N., 1965; Basel 5-20: Becker, W. and Fenkart, R., 1971. Basel 11 is divided into 2 clusters A and B. The institute itself uses the abbreviation Ba.
 
 * Bibcode (1971): [1971A%26AS....4..241B](http://adsabs.harvard.edu/abs/1971A%26AS....4..241B)
 
 
-####Berk: Berkeley Open Cluster Catalogue  <a name="Berk"></a>  [:arrow_up_small:](#top)
+####Berk: Berkeley Open Cluster Catalogue  <a name="Berk"></a>
 > This Catalogue consists of 104 open star clusters, 88 of which were originally published in 1958 by Gosta Lynga of the university of California in Berkeley. Only 21 of these clusters are also included in other catalogues, including 5 NGC and 1 IC object. Berk 42 (= NGC 6749) is now classified as a globular cluster, one of the most difficult NGC globulars in the sky.
 
 * Bibcode (1958): [1958csca.book.....A](http://adsabs.harvard.edu/abs/1958csca.book.....A)
 
 
-####Biur: Biurakan  <a name="Biur"></a>  [:arrow_up_small:](#top)
+####Biur: Biurakan  <a name="Biur"></a>
 > Catalogue of 13 open clusters listed in 1959 - 1960 by the Biurakan Astrophysical Observatory in Armenia. B.E. Markarian is amoung this institute's most famous astronomers. Biur 6 seems to be unrecorded.
 
 
@@ -249,6 +250,18 @@ Catalogue      | Full Name                                  | Primary type of ob
 
 ####DoDz: Dolidze/Dzhimshelejshvili <a name="DoDz">
 > Follow-up list to the Dolidze list (see Do), made by russian astronomers Madona V. Dolidze and G. N. Dzhimshelejshvili  It contains 11 additional clusters.
+
+
+####King: 
+> In 1949, the Americal astronomer Ivan King found several new galactic clusters during examination of photographs made with the Great Metcalf Refractor (16") of Harvard College Observatory. He identified 12 clusters as "certain physical clusters" and another 9 as "suspected clusters". 
+
+* Bibcode (1949): [1949BHarO.919...41K](http://adsabs.harvard.edu/abs/1949BHarO.919...41K)
+
+
+####Mel: Melotte Catalogue of Star Clusters <a name="Mel">
+> The English amateur astronomer John Franklin-Adams (1843–1912) created an early photographic atlas of the sky, based on plates taken at Johannesburg, South Africa, and Godalming, England. It was published posthumously in 1913–1914 and contains 206 charts covering the whole sky, each 15° square, and showing stars as faint as 17th magnitude. Philibert Jacques Melotte scanned the Franklin-Adams chart plates for star clusters and published his catalogue of 245 objects in 1915. The Melotte catalogue contains both open clusters and globular clusters. (from [DeepskyPedia](http://deepskypedia.com/wiki/The_Melotte_Catalogue_of_Star_Clusters))
+
+* Bibcode [1915MmRAS..60..175M](http://adsabs.harvard.edu/abs/1915MmRAS..60..175M)
 
 
 ####Roslund <a name="Roslund">
@@ -282,22 +295,23 @@ of astronomical instruments now being in Chile.
 * Bibcode: [1930LicOB.420..154T](http://adsabs.harvard.edu/abs/1930LicOB.420..154T)  (table 16)
 
 
-### Planetary Nebula <a name="Planetary Nebula"></a>  [:arrow_up_small:](#top)
+### Planetary Nebula <a name="Planetary Nebula"></a>
 
 ####Abell: Abell Catalog of Planetary Nebulae <a name="Abell"></a>
 > This is a list of 86 planetary nebula identified by George Abell on the plates of the [first Palomar Observatory Sky Survey](http://adsabs.harvard.edu/abs/1959ASPL....8..121A). Abell 11, 32, 76, 85 were later not confirmed as planetary nebula. Notable entries include the Medusa Nebula (Abell 21) and Abell 39. This list is not to be confused with the Abell catalogue of rich clusters of galaxies (acronym AGC or AGO).
 
-* Bibcode: [1966ApJ...144..259A](http://adsabs.harvard.edu/abs/1966ApJ...144..259A)
+* Bibcode (1955): [1955PASP...67..258A](http://adsabs.harvard.edu/abs/1955PASP...67..258A) 
+* Bibcode (1966): [1966ApJ...144..259A](http://adsabs.harvard.edu/abs/1966ApJ...144..259A)
 
 
-### Stars <a name="Stars"></a>  [:arrow_up_small:](#top)
+### Stars <a name="Stars"></a>
 
 ####ADS: Aitken, New general catalogue of Double Stars <a name="ADS"></a>
 > Catalogue of 17.180 double stars north of declination -30°, compiled by Robert Grant Aitken in 1932. It was a successor to the Burnham Double Star Catalogue.
 
 * Bibcode: [1932ApJ....76..320V](http://adsabs.harvard.edu/abs/1932ApJ....76..320V)
 
-### Globular Clusters  <a name="Globular Clusters"></a>  [:arrow_up_small:](#top)
+### Globular Clusters  <a name="Globular Clusters"></a>
 
 ####G: Globular Clusters in M31, from the Atlas of the Andromeda Galaxy <a name="G"></a>
 > Edwin Hubble was the first to provisionally identify 140 nebulous objects in M31 as globular clusters, using the 100" Mount Wilson telescope (bibcode [1932ApJ....76...44H](http://adsabs.harvard.edu/abs/1932ApJ....76...44H)). As of 2012, 245 globular clusters have been confirmed, but many more candidates are listed. Among amateur astronomers, the most-used reference is the Atlas of the Andromeda Galaxy by Paul W. Hodge published in 1981. It indicates the location of 355 globular clusters on plates of the 4m Kitt Peak telescope, preceded by the letter 'G'. 
@@ -308,12 +322,12 @@ of astronomical instruments now being in Chile.
 #### Pal: Palomar Globular Clusters <a name="Pal"></a>
 The Palomar Clusters were discovered on the plates of the Palomar Observatory Sky Survey. They were catalogued by George Abell but naming them Palomar should probably be credited to Helen Sawyer Hogg. The initial list included just 13 clusters with Pal 14 and Pal 15 added later.
 
+* Bibcode (1955): [1955PASP...67..258A](http://adsabs.harvard.edu/abs/1955PASP...67..258A)
 
 
 
 
-
-### Galaxies <a name="Galaxies"></a>  [:arrow_up_small:](#top)
+### Galaxies <a name="Galaxies"></a>
 
 #### Arp : Arp Atlas of Peculiar Galaxies <a name="Arp"></a>
 > In 1959, Vorontsov and Velyaminov catalogued 355 peculiar galaxies based on the first Palomar Sky Survey. Halton Arp had the opportuniy to turn the 200-inch individually on the most interesting objects. In 1966 he compiled this atlas of 338 objects with the aim to present a number of examples of various kinds of peculiar galaxies. The atlas displays them in groupings that appear roughly similar, thereby furnishing also a rough, initial classification. Mr. Arp's hope was to clarify the workings of galaxies themselves, to reveal physical processes and how they operate in galaxies, and ultimately to furnish a better understanding of the workings of the universe as a whole.
@@ -346,8 +360,13 @@ The original Arp Atlas of Peculiar Galaxies is reproduced on [Caltech's Level 5]
 (part VIII): [1981A%26AS...43..307L](http://adsabs.harvard.edu/abs/1981A%26AS...43..307L); 
 (part IX): [1981A%26AS...46..311L](http://adsabs.harvard.edu/abs/1981A%26AS...46..311L)
 
+
 ####PGC: Principal Galaxy Catalogue   <a name="PGC"></a>
-> Initially published by Georges Paturel (Observatory of Lyon), Lucie Bottinelli, Lucienne Gouguenheim and Pascal Fouqué (Observatory of Parijs), containing detailed data on 73.197 objects. The PGC was the basis for the LEDA (Lyon-Meudon extragalactic database). In 2003, the PGC was extended to include 983.261 galaxies brighter than magnitude 18 and included in the HyperLeda database.
+> The original version of this catalogue was published by Georges Paturel (Observatory of Lyon), Lucie Bottinelli, Lucienne Gouguenheim and Pascal Fouqué (Observatory of Parijs). It contained detailed data on 73.197 objects and was the basis for the LEDA (Lyon-Meudon Extragalactic DAtabase). In 2003, the PGC was extended to include 983.261 confirmed galaxies brighter than a blue magnitude of 18 and now constitutes the framework of the HYPERLEDA database. The PGC is a primary resource for current data on galaxies, including galaxy designations from 50 catalogues.
+
+* The full catalogue is distributed through the CDS and can be extracted from [HYPERLEDA](http://leda.univ-lyon1.fr/)
+
+* Bibcode (2003): [2003A&A...412...45P](http://adsabs.harvard.edu/cgi-bin/bib_query?2003A&A...412...45P)
 
 
 ####UGC: Uppsala General Catalogue of Galaxies  <a name="UGC"></a>
@@ -358,7 +377,7 @@ The original Arp Atlas of Peculiar Galaxies is reproduced on [Caltech's Level 5]
 
 
 
-### Galaxy Groups and Clusters  <a name="Galaxy Clusters"></a>  [:arrow_up_small:](#top)
+### Galaxy Groups and Clusters  <a name="Galaxy Clusters"></a> 
 
 ####AGC: Abell Catalog of rich clusters of galaxies <a name="AGC"></a>
 > This catalogue is the best known work of George O. Abell. The original catalogue of 1958 listed 2712 rich clusters of at galaxies, found during the first Palomar Observatory Sky Survey on plates taken with the 48" Schmidt telescope. The catalog was subsequently extended to include clusters at the southern hemisphere, collected from a survey of UK 1.2m Schmidt telescope and now includes 4073 galaxy clusters with at least 30 members.
@@ -385,7 +404,7 @@ The full atlas of compact groups can be found in Bibcode [1993ApL....29....1H](h
 * Bibcode: [1976A%26AS...23..109R] (http://adsabs.harvard.edu/abs/1976A%26AS...23..109R)
 
 
-## Non-visual Catalogues  <a name="Non-visual Catalogues"></a>  [:arrow_up_small:](#top)
+## Non-visual Catalogues  <a name="Non-visual Catalogues"></a>
 
 ####Ter: Terzan <a name="Ter"></a>
 > French Astronomer Agop Terzan discovered 11 globular clusters in the infrared. They are all heavily obscured and situated near the Galactic Center. The original Terzan 11 was a rediscovery of Terzan 5; newer lists therefore renumber the original Terzan 12 as Terzan 11. Terzan 7 and 8 are probably members of the Sagittarius Dwarf Elliptical Galaxy.
