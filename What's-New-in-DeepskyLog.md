@@ -1,3 +1,9 @@
+# DeepskyLog 5.0.9
+
++ The footer is always shown now.
+
+See issue [#483](https://github.com/DeepskyLog/DeepskyLog/issues/483).
+
 # DeepskyLog 5.0.8
 
 + Make it possible for observers which are not logged in to change the date.
