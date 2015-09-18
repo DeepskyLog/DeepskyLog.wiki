@@ -1,3 +1,11 @@
+# DeepskyLog 5.0.10
+
++ You can now download forms to make sketches and log your observations. Go to the menu 'Downloads'-'Forms'.
+
+![Sketch form](https://cloud.githubusercontent.com/assets/1202239/9698630/e2f8ce24-53bf-11e5-9949-f245895f4585.png)
+
+See issue [#402](https://github.com/DeepskyLog/DeepskyLog/issues/402).
+
 # DeepskyLog 5.0.9
 
 + The footer is always shown now.
