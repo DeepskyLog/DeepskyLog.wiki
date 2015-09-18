@@ -1,3 +1,9 @@
+# DeepskyLog 5.0.11
+
++ When showing a list of objects, the columns with 'Highest altitude', ... were not always calculated.
+
+See issue [#482](https://github.com/DeepskyLog/DeepskyLog/issues/482).
+
 # DeepskyLog 5.0.10
 
 + You can now download forms to make sketches and log your observations. Go to the menu 'Downloads'-'Forms'.
