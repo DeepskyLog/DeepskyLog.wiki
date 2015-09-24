@@ -1,3 +1,11 @@
+# DeepskyLog 5.0.12
+
++ Reworked the table for the 'Most popular objects'. The table should load much faster and already shows the new style that will be implemented for all tables.
+
+![The new tables](https://github.com/DeepskyLog/Documents/blob/master/Images/Release%20Notes/5.0/issue422.png)
+
+See issue [#422](https://github.com/DeepskyLog/DeepskyLog/issues/422)
+
 # DeepskyLog 5.0.11
 
 + When showing a list of objects, the columns with 'Highest altitude', ... were not always calculated.
