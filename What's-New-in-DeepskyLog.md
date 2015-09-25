@@ -1,3 +1,10 @@
+# DeepskyLog 5.0.15
+
++ Sort on the diameter of the instruments, not longer on the name of the instrument.
++ Remove query to search for all observations made with a certain instrument.
+
+See issue [#481](https://github.com/DeepskyLog/DeepskyLog/issues/481) and issue [#417](https://github.com/DeepskyLog/DeepskyLog/issues/417)
+
 # DeepskyLog 5.0.14
 
 + Fixed problem with dates when adapting a session
