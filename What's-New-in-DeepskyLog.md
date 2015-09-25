@@ -1,3 +1,11 @@
+# DeepskyLog 5.0.14
+
++ Fixed problem with dates when adapting a session
++ Return to list of personal sessions after adding, adapting or deleting a session.
++ Fix moon size in the left menu.
+
+See issue [#486](https://github.com/DeepskyLog/DeepskyLog/issues/486)
+
 # DeepskyLog 5.0.13
 
 + Fixed errors in the comets module when not logged in. Make it possible again to add new comets to DeepskyLog.
