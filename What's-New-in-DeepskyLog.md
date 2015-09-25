@@ -1,3 +1,9 @@
+# DeepskyLog 5.0.13
+
++ Fixed errors in the comets module when not logged in. Make it possible again to add new comets to DeepskyLog.
+
+See issue [#493](https://github.com/DeepskyLog/DeepskyLog/issues/493)
+
 # DeepskyLog 5.0.12
 
 + Reworked the table for the 'Most popular objects'. The table should load much faster and already shows the new style that will be implemented for all tables.
