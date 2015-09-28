@@ -1,3 +1,9 @@
+# DeepskyLog 5.0.16
+
++ Make adding comet observations work again.
+
+See issue [#499](https://github.com/DeepskyLog/DeepskyLog/issues/499)
+
 # DeepskyLog 5.0.15
 
 + Sort on the diameter of the instruments, not longer on the name of the instrument.
