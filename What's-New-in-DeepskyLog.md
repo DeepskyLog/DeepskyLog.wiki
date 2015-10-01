@@ -1,3 +1,9 @@
+# DeepskyLog 5.0.17
+
++ Make it possible to remove or adapt comet observations.
+
+See issue [#501](https://github.com/DeepskyLog/DeepskyLog/issues/501)
+
 # DeepskyLog 5.0.16
 
 + Make adding comet observations work again.
