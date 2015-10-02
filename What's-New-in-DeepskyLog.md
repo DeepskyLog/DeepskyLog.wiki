@@ -1,3 +1,9 @@
+# DeepskyLog 5.0.18
+
++ Add the search field to the 'Adapt location' screen.
+
+See issue [#503](https://github.com/DeepskyLog/DeepskyLog/issues/503)
+
 # DeepskyLog 5.0.17
 
 + Make it possible to remove or adapt comet observations.
