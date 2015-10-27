@@ -1,3 +1,7 @@
+# DeepskyLog 5.0.19
+
++ Speed up the table with the observations. This change is at this moment only visible if you search for observations using the menu at the left of your screen. Expect this change everywhere in one of the next releases.
+
 # DeepskyLog 5.0.18
 
 + Add the search field to the 'Adapt location' screen.
