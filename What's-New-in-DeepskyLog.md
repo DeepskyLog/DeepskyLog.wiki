@@ -2,6 +2,8 @@
 
 + Speed up the table with the observations. This change is at this moment only visible if you search for observations using the menu at the left of your screen. Expect this change everywhere in one of the next releases.
 
+![datatables](https://cloud.githubusercontent.com/assets/7261529/10756130/5b1320de-7ca2-11e5-9f73-72947bdbf548.png)
+
 # DeepskyLog 5.0.18
 
 + Add the search field to the 'Adapt location' screen.
