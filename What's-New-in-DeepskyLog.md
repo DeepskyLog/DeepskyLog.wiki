@@ -1,3 +1,13 @@
+# DeepskyLog 5.0.20
+
++ Reworked the settings page. It is not longer needed to enter your password when you change some settings. 
+
+![newsettings](https://cloud.githubusercontent.com/assets/7261529/10791137/56efcc4c-7d87-11e5-9f6d-26e794ec77e9.png)
+
+![changepassword](https://cloud.githubusercontent.com/assets/7261529/10791153/72c4b180-7d87-11e5-895d-9eb66628c323.png)
+
+See issue [#497](https://github.com/DeepskyLog/DeepskyLog/issues/497), issue [#508](https://github.com/DeepskyLog/DeepskyLog/issues/508), issue [#509](https://github.com/DeepskyLog/DeepskyLog/issues/509), issue [#444](https://github.com/DeepskyLog/DeepskyLog/issues/444) and issue [#449](https://github.com/DeepskyLog/DeepskyLog/issues/449). 
+
 # DeepskyLog 5.0.19
 
 + Speed up the table with the observations. This change is at this moment only visible if you search for observations using the menu at the left of your screen. Expect this change everywhere in one of the next releases.
