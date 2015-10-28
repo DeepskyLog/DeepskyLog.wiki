@@ -1,6 +1,6 @@
 # DeepskyLog 5.0.20
 
-+ Reworked the settings page. It is not longer needed to enter your password when you change some settings. 
++ Reworked the settings page. It is not longer needed to enter your password when you change some settings. Resetting your password is also more user friendly.
 
 ![newsettings](https://cloud.githubusercontent.com/assets/7261529/10791137/56efcc4c-7d87-11e5-9f6d-26e794ec77e9.png)
 
