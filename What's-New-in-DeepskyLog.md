@@ -1,3 +1,8 @@
+DeepskyLog 5.0.21
+
++ Readded the translate button to the new datatables. See issue [#515](https://github.com/DeepskyLog/DeepskyLog/issues/515)
+![issue515](https://cloud.githubusercontent.com/assets/7261529/10967580/c293c8ec-83bb-11e5-8a70-c5f70b162736.png)
+
 # DeepskyLog 5.0.20
 
 + Reworked the settings page. It is not longer needed to enter your password when you change some settings. Resetting your password is also more user friendly.
