@@ -1,4 +1,4 @@
-# DepeskyLog 5.0.22
+# DeepskyLog 5.0.22
 
 + The new datatables don't show the instrument name anymore, but only the diameter. See issue [#525](https://github.com/DeepskyLog/DeepskyLog/issues/525)
 
