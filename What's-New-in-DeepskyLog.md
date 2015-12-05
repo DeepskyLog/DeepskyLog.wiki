@@ -1,3 +1,8 @@
+# DeepskyLog 5.0.23
+
++ DeepskyLog sends more professional looking mails. See issue [#530](https://github.com/DeepskyLog/DeepskyLog/issues/530).
+![issue530](https://cloud.githubusercontent.com/assets/7261529/11608070/c3beafe6-9b5f-11e5-8cab-14b5f8cf12c6.png)
+
 # DeepskyLog 5.0.22
 
 + The new datatables don't show the instrument name anymore, but only the diameter. See issue [#525](https://github.com/DeepskyLog/DeepskyLog/issues/525)
