@@ -1,3 +1,10 @@
+# DeepskyLog 5.0.24
+
++ DeepskyLog adds the possibility to reset your password. See issue [#367](https://github.com/DeepskyLog/DeepskyLog/issues/367).
+![lostpassword1](https://cloud.githubusercontent.com/assets/7261529/11906557/ba7bcb26-a5cd-11e5-9303-62770bb87440.png)
+![lostpassword2](https://cloud.githubusercontent.com/assets/7261529/11906555/ba74fab2-a5cd-11e5-9c9c-d18e06d03c7d.png)
+![lostpassword3](https://cloud.githubusercontent.com/assets/7261529/11906556/ba7875de-a5cd-11e5-8fa1-45a320639157.png)
+
 # DeepskyLog 5.0.23
 
 + DeepskyLog sends more professional looking mails. See issue [#530](https://github.com/DeepskyLog/DeepskyLog/issues/530).
