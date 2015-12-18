@@ -1,3 +1,7 @@
+# DeepskyLog 5.0.25
+
++ When searching for an object, you DeepskyLog tells you if you have already observed that object using a code: Y(318/7), means that you have already observed this object 7 times, and there are already 318 observations of this object in total. When you click the code, you are now correctly taken to the list of your observations. See issue [#533](https://github.com/DeepskyLog/DeepskyLog/issues/533).
+
 # DeepskyLog 5.0.24
 
 + DeepskyLog adds the possibility to reset your password. See issue [#367](https://github.com/DeepskyLog/DeepskyLog/issues/367).
