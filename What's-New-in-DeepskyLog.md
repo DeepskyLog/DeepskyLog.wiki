@@ -1,3 +1,10 @@
+# DeepskyLog 5.0.27
+
++ Added new statistics. You can now see the number of observations per country and the number of observations per month. Not only for yourself, but also for the whole DeepskyLog database or for a given country. See issue [#544](https://github.com/DeepskyLog/DeepskyLog/issues/544).
+
+![chart](https://cloud.githubusercontent.com/assets/7261529/12256271/5dba0b18-b8fc-11e5-95f9-55ebfbf5feb1.png)
+![chart 1](https://cloud.githubusercontent.com/assets/7261529/12256273/6023dd48-b8fc-11e5-9d63-b575df759621.png)
+
 # DeepskyLog 5.0.26
 
 + The administrators can again adapt the firstname, name and mail address of observers. See issue [#524](https://github.com/DeepskyLog/DeepskyLog/issues/524).
