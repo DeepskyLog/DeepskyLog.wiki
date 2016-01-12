@@ -1,6 +1,6 @@
 # DeepskyLog 5.0.28
 
-Adapt drop-down menu's to make it possible to enter text. See issue [#546](https://github.com/DeepskyLog/DeepskyLog/issues/546).
++ Adapt drop-down menu's to make it possible to enter text. See issue [#546](https://github.com/DeepskyLog/DeepskyLog/issues/546).
 
 # DeepskyLog 5.0.27
 
