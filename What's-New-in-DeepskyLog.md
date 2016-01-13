@@ -6,6 +6,8 @@
 
 + Adapt drop-down menu's to make it possible to enter text. See issue [#546](https://github.com/DeepskyLog/DeepskyLog/issues/546).
 
+![dropdown](https://cloud.githubusercontent.com/assets/7261529/12310713/1087c568-ba52-11e5-94f0-5293c6bc2e58.png)
+
 # DeepskyLog 5.0.27
 
 + Added new statistics. You can now see the number of observations per country and the number of observations per month. Not only for yourself, but also for the whole DeepskyLog database or for a given country. The loading of the statistics page is loading much faster now. See issue [#544](https://github.com/DeepskyLog/DeepskyLog/issues/544).
