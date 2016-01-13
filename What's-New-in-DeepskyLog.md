@@ -1,3 +1,7 @@
+# DeepskyLog 5.0.29
+
++ Major speed improvement in the 'Popular Observers' page. Some page which are only visible for administrators are also much faster now. See issue [#549](https://github.com/DeepskyLog/DeepskyLog/issues/549).
+
 # DeepskyLog 5.0.28
 
 + Adapt drop-down menu's to make it possible to enter text. See issue [#546](https://github.com/DeepskyLog/DeepskyLog/issues/546).
