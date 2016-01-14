@@ -1,6 +1,14 @@
+# DeepskyLog 5.0.30
+
++ Fix the layout of the catalogs page. See issues [#425](https://github.com/DeepskyLog/DeepskyLog/issues/425) and [#523](https://github.com/DeepskyLog/DeepskyLog/issues/523).
+
+![catalogs](https://cloud.githubusercontent.com/assets/7261529/12338717/5aab37b4-bb11-11e5-946c-9dc469484de4.png)
+
++ Also add the 'Register' button at the end of the registration page.
+
 # DeepskyLog 5.0.29
 
-+ Major speed improvement in the 'Popular Observers' page. Some page which are only visible for administrators are also much faster now. See issue [#549](https://github.com/DeepskyLog/DeepskyLog/issues/549).
++ Major speed improvement in the 'Popular Observers' page. Some pages which are only visible for administrators are also much faster now. See issue [#549](https://github.com/DeepskyLog/DeepskyLog/issues/549).
 
 # DeepskyLog 5.0.28
 
