@@ -4,7 +4,7 @@
 
 ![catalogs](https://cloud.githubusercontent.com/assets/7261529/12338717/5aab37b4-bb11-11e5-946c-9dc469484de4.png)
 
-+ Also add the 'Register' button at the end of the registration page.
++ Also add the 'Register' button at the end of the registration page. See issue [#441](https://github.com/DeepskyLog/DeepskyLog/issues/441).
 
 # DeepskyLog 5.0.29
 
