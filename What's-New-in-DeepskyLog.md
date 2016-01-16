@@ -1,3 +1,13 @@
+# DeepskyLog 5.0.31
+
++ Issue [#558](https://github.com/DeepskyLog/DeepskyLog/issues/558): Scrolling with "TAB" key does not allow open drop-down menu with arrow key
++ Issue [#559](https://github.com/DeepskyLog/DeepskyLog/issues/559): Error when clicking the number of observations of a catalog or list with overview of observers
++ Issue [#560](https://github.com/DeepskyLog/DeepskyLog/issues/560): Confusing "M45" prefill in Search field
++ Issue [#561](https://github.com/DeepskyLog/DeepskyLog/issues/561): Main "Search observation" button gives Error message
++ Issue [#562](https://github.com/DeepskyLog/DeepskyLog/issues/562): Default language in "search observation query" is DUTCH
++ Issue [#563](https://github.com/DeepskyLog/DeepskyLog/issues/563): Unclear usability: double entry area for search observations
++ Issue [#574](https://github.com/DeepskyLog/DeepskyLog/issues/574): URL to "new location" in personal settings does not work
+
 # DeepskyLog 5.0.30
 
 + Fix the layout of the catalogs page. See issues [#425](https://github.com/DeepskyLog/DeepskyLog/issues/425) and [#523](https://github.com/DeepskyLog/DeepskyLog/issues/523).
