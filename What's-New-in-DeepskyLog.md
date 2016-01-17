@@ -6,6 +6,7 @@
 + Issue [#561](https://github.com/DeepskyLog/DeepskyLog/issues/561): Main "Search observation" button gives Error message
 + Issue [#562](https://github.com/DeepskyLog/DeepskyLog/issues/562): Default language in "search observation query" is DUTCH
 + Issue [#563](https://github.com/DeepskyLog/DeepskyLog/issues/563): Unclear usability: double entry area for search observations
++ Issue [#564](https://github.com/DeepskyLog/DeepskyLog/issues/564): Forgotten translation "stored queries" at botton search query menu
 + Issue [#574](https://github.com/DeepskyLog/DeepskyLog/issues/574): URL to "new location" in personal settings does not work
 
 # DeepskyLog 5.0.30
