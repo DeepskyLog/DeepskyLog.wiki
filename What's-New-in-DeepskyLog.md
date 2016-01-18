@@ -1,3 +1,13 @@
+# DeepskyLog 5.0.32
+
++ Issue [#297](https://github.com/DeepskyLog/DeepskyLog/issues/297): In the 'Add site' page, we should mention that Limiting Magnitude is Naked Eye Limiting Magnitude.
++ Issue [#565](https://github.com/DeepskyLog/DeepskyLog/issues/565): Unclear / usability: Split entry of catalogue and number
++ Issue [#568](https://github.com/DeepskyLog/DeepskyLog/issues/568): Buttons at Right side: not user-friendly
++ Issue [#572](https://github.com/DeepskyLog/DeepskyLog/issues/572): "Add obs" button gives "new obs list" message when no observation location
++ Issue [#573](https://github.com/DeepskyLog/DeepskyLog/issues/573): NEW button logo incorrectly used for logging new observation
++ Issue [#575](https://github.com/DeepskyLog/DeepskyLog/issues/575): New location: La Silla is "default" google maps location
++ Issue [#580](https://github.com/DeepskyLog/DeepskyLog/issues/580): Some issues with the comets module
+
 # DeepskyLog 5.0.31
 
 + Issue [#558](https://github.com/DeepskyLog/DeepskyLog/issues/558): Scrolling with "TAB" key does not allow open drop-down menu with arrow key
