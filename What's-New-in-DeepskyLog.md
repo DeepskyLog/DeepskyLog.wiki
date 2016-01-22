@@ -1,3 +1,7 @@
+# DeepskyLog 5.0.33
+
++ When seeing a list of the observations, you can know see the diameter of the instruments in mm or in inches.
+
 # DeepskyLog 5.0.32
 
 + Issue [#297](https://github.com/DeepskyLog/DeepskyLog/issues/297): In the 'Add site' page, we should mention that Limiting Magnitude is Naked Eye Limiting Magnitude.
