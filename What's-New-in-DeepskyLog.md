@@ -1,5 +1,9 @@
 # DeepskyLog 5.0.33
 
++ Removed some old libraries. Reworked the popups in DeepskyLog.
+
+# DeepskyLog 5.0.33
+
 + When seeing a list of the observations, you can know see the diameter of the instruments in mm or in inches.
 
 # DeepskyLog 5.0.32
