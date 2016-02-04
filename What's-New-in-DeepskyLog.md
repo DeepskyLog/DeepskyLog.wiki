@@ -1,4 +1,4 @@
-# DeepskyLog 5.0.33
+# DeepskyLog 5.0.34
 
 + Removed some old libraries. Reworked the popups in DeepskyLog.
 
