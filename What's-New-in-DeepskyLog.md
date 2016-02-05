@@ -1,3 +1,9 @@
+# DeepskyLog 5.0.35
+
+Bug fix.
+
++ Issue [#595](https://github.com/DeepskyLog/DeepskyLog/issues/595): Clicking on YD(17/1) 20060721 in the object page of Abell 39 does not return the observations
+
 # DeepskyLog 5.0.34
 
 + Removed some old libraries. Reworked the popups in DeepskyLog.
