@@ -1,3 +1,7 @@
+# DeepskyLog 5.0.36
+
+The new datatables show an icon when the observation has a drawing.
+
 # DeepskyLog 5.0.35
 
 Bug fix.
