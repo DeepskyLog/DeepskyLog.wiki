@@ -1,3 +1,9 @@
+# DeepskyLog 5.0.37
+
+Bug fix.
+
++ Issue [#590](https://github.com/DeepskyLog/DeepskyLog/issues/590): New object and rename list problems.
+
 # DeepskyLog 5.0.36
 
 The new datatables show an icon when the observation has a drawing.
