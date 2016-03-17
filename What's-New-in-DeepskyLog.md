@@ -1,3 +1,7 @@
+# DeepskyLog 5.0.38
+
++ Issue [#594](https://github.com/DeepskyLog/DeepskyLog/issues/594): Observations of Abell 39 can not be found using the Quick search options
+
 # DeepskyLog 5.0.37
 
 Bug fix.
