@@ -1,3 +1,8 @@
+# DeepskyLog 5.0.39
+
++ Issue [#605](https://github.com/DeepskyLog/DeepskyLog/issues/605): Please don't show the dialog after adding an object to an observing list.
++ Issue [#602](https://github.com/DeepskyLog/DeepskyLog/issues/602): Duplicate observations added during CSV import.
+
 # DeepskyLog 5.0.38
 
 + Issue [#594](https://github.com/DeepskyLog/DeepskyLog/issues/594): Observations of Abell 39 can not be found using the Quick search options
