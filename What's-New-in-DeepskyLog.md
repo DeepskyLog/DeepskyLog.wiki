@@ -1,3 +1,11 @@
+# DeepskyLog 5.0.41
+
++ Issue [#611](https://github.com/DeepskyLog/DeepskyLog/issues/611): Error message after deleting an observation.
+
+# DeepskyLog 5.0.40
+
++ Reworked the DeepskyLog stars code. Should work much faster and fix some bugs.
+
 # DeepskyLog 5.0.39
 
 + Issue [#605](https://github.com/DeepskyLog/DeepskyLog/issues/605): Please don't show the dialog after adding an object to an observing list.
