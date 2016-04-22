@@ -1,3 +1,7 @@
+# DeepskyLog 5.0.42
+
++ Issue [#610](https://github.com/DeepskyLog/DeepskyLog/issues/610): Unclear error message when logging in fails.
+
 # DeepskyLog 5.0.41
 
 + Issue [#611](https://github.com/DeepskyLog/DeepskyLog/issues/611): Error message after deleting an observation.
