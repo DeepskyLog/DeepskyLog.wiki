@@ -1,3 +1,9 @@
+# DeepskyLog 5.0.43
+
+Fixed some problems with lists.
+
++ Issue [#606](https://github.com/DeepskyLog/DeepskyLog/issues/606): Missing objects in lists after changing from private to public and adding extra objects
+
 # DeepskyLog 5.0.42
 
 + Issue [#610](https://github.com/DeepskyLog/DeepskyLog/issues/610): Unclear error message when logging in fails.
