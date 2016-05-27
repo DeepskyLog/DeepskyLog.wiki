@@ -2,6 +2,8 @@
 
 You can now see the number of characters that you already used and can still use in the textareas.
 
+![](https://cloud.githubusercontent.com/assets/7261529/15608906/0b3f5b2c-241d-11e6-8c30-f7fe2faf1741.png)
+
 + Issue [#618](https://github.com/DeepskyLog/DeepskyLog/issues/618): Text in session has been cut off.
 
 # DeepskyLog 5.0.44
@@ -9,8 +11,8 @@ You can now see the number of characters that you already used and can still use
 You can now select the Creative Common licenses to add to your sketches and drawings. 
 
 ![](https://cloud.githubusercontent.com/assets/7261529/15608859/bd456ad8-241c-11e6-923f-58df24193c52.png)
-![](https://cloud.githubusercontent.com/assets/7261529/15608860/bd55437c-241c-11e6-81f1-27874f045562.png)
 ![](https://cloud.githubusercontent.com/assets/7261529/15608861/bd5ef6a6-241c-11e6-8908-1a681a797c13.png)
+![](https://cloud.githubusercontent.com/assets/7261529/15608860/bd55437c-241c-11e6-81f1-27874f045562.png)
 
 + Issue [#597](https://github.com/DeepskyLog/DeepskyLog/issues/597): Offer observers creative commons options when setting a copyright notice.
 
