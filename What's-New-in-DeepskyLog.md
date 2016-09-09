@@ -1,3 +1,7 @@
+# DeepskyLog 5.0.46
+
+Updated the external libraries DeepskyLog uses. This will make DeepskyLog more future-proof.
+
 # DeepskyLog 5.0.45
 
 You can now see the number of characters that you already used and can still use in the textareas.
