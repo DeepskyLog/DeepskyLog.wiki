@@ -1,3 +1,9 @@
+# DeepskyLog 5.0.47
+
+Corrected the text in the messages you receive when you earned a new DeepskyLog star. 
+
++ Issue [#625](https://github.com/DeepskyLog/DeepskyLog/issues/625)
+
 # DeepskyLog 5.0.46
 
 Updated the external libraries DeepskyLog uses. This will make DeepskyLog more future-proof.
