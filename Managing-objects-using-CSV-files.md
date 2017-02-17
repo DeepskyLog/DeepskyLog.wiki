@@ -5,6 +5,8 @@ You can manage objects in DeepskyLog by composing a script with commands:
 + Every command uses one line in a CSV-file.
 + Every command consists of an instruction, an object and two columns of data.
 
+A [small movie](https://github.com/DeepskyLog/Documents/blob/master/HowTos/Manage%20objects%20using%20CSV%20file.mp4?raw=true) where to upload the CSV-file. You need to be logged in as administrator to be able to do this!
+
 The possible commands are:
 
 + **NO**: New Object, data1= catalog, data2=number in catalog
@@ -25,8 +27,8 @@ Example:
 + **RAN**: Remove Alternative Name
 
 In the following example, you can see that the catalog is empty. This is because the alternative name does not have a catalog.
-`RAN;M 31;;The Andromeda Galaxy
-AN;M 31;;Andromeda Galaxy`
+`RAN;M 31;;The Andromeda Galaxy`
+`AN;M 31;;Andromeda Galaxy`
   
 + **PO**: Part Of
 
@@ -41,8 +43,8 @@ Example:
 + **RRO**: Remove object and replace observations of this object by observations of Object
 
 Example:
-`RRO;Kemble's Cascade;Kemble;1
-AN;Kemble 1;;Kemble's Cascade`
+`RRO;Kemble's Cascade;Kemble;1`
+`AN;Kemble 1;;Kemble's Cascade`
  
 + **RA**: set RA,data1=empty,data2=ra in decimal notation (eg 12h30 = 12.5)
 
@@ -89,8 +91,8 @@ Example:
 + **NOC**: New Object Complete, this will give all information in one go. 
 
 Example:
-`NOC;Arp 142;Arp;142;GALXY;HYA;9.629;2.76;13.9;99.9;90;48;999
-NOC;object;catalog;index;type;constellation;ra;decl;mag;sb;diam1;diam2;pa` 
+`NOC;Arp 142;Arp;142;GALXY;HYA;9.629;2.76;13.9;99.9;90;48;999`
+`NOC;object;catalog;index;type;constellation;ra;decl;mag;sb;diam1;diam2;pa` 
 
 **The script stops when an empty line is encountered!!**
  
