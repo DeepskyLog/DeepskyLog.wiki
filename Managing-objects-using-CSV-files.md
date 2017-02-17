@@ -18,68 +18,83 @@ Example:
 + **AN**: Alternative name, data1= catalog, data2=nummer in catalog
 
 Example:
+
 `AN;M 31;NGC;205`
 
 + **NN**: New name, gives a new name to an object
 
 Example:
+
 `NN;MCG -3+2+22;PGC;5646`
 
 + **RAN**: Remove Alternative Name
 
 In the following example, you can see that the catalog is empty. This is because the alternative name does not have a catalog.
+
 `RAN;M 31;;The Andromeda Galaxy`
+
 `AN;M 31;;Andromeda Galaxy`
   
 + **PO**: Part Of
 
 Example:
+
 `PO;M 66;Arp;317`
  
 + **RPO**: remove part of
 
 Example:
+
 `RPO;M 66;Arp 317`
  
 + **RRO**: Remove object and replace observations of this object by observations of Object
 
 Example:
+
 `RRO;Kemble's Cascade;Kemble;1`
+
 `AN;Kemble 1;;Kemble's Cascade`
  
 + **RA**: set RA,data1=empty,data2=ra in decimal notation (eg 12h30 = 12.5)
 
 Example:
+
 `RA;Arp 123;;12.5`
  
 + **DE**: set declination,data1=empty,data2=declination in decimal notation (eg 12d30 = 12.5)
 
 Example:
+
 `DE;Arp 123;;75.20`
  
 + **CON**: set constellation (attention: 3 CHARACTERS!)
 
 Example:
+
 `CON;M 31;AND`
  
 + **TYP**: set object type (attention 5 CHARACTERS!)
 
 Example:
+
 `TYP;M 31;GALAX`
  
 + **MG**: magnitude, if not known, the value to add is 99.9
 
 Example:
+
 `MG;M 31;;5.0`
  
 + **SB**: surface brightness, if not known, the value to add is 99.9
 
 Example:
+
 `SB;M 31;;10.0`
  
 + **D1**: diameter 1 in Arc SECONDS!
 
 Example:
+
 `D1;M 31;600`
  
 + **D2**: diameter 2 in arc seconds!
@@ -87,12 +102,15 @@ Example:
 + **PA**: position angle, if not know, use the value 999
 
 Example:
+
 `PA;M 31;;45`
 
 + **NOC**: New Object Complete, this will give all information in one go. 
 
 Example:
+
 `NOC;Arp 142;Arp;142;GALXY;HYA;9.629;2.76;13.9;99.9;90;48;999`
+
 `NOC;object;catalog;index;type;constellation;ra;decl;mag;sb;diam1;diam2;pa` 
 
 **The script stops when an empty line is encountered!!**
