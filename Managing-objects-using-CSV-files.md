@@ -12,6 +12,7 @@ The possible commands are:
 + **NO**: New Object, data1= catalog, data2=number in catalog
 
 Example:
+
 `NO;Kemble 2;Kemble;2`
 
 + **AN**: Alternative name, data1= catalog, data2=nummer in catalog
