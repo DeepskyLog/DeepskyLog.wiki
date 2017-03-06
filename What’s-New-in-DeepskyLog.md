@@ -1,2 +1,0 @@
-DeepskyLog now offers exporting your observations to SkySafari.
-The resulting .skylist file can be directly imported into Skysafari and contains your observations marked Observed, along with the date, location, optics used and description. 
