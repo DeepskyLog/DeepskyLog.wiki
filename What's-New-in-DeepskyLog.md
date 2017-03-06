@@ -1,3 +1,10 @@
+# DeepskyLog 5.0.48
+
+DeepskyLog now offers exporting your observations to SkySafari.
+The resulting .skylist file can be directly imported into Skysafari and contains your observations marked Observed, along with the date, location, optics used and description. 
+
++ Issue [#646](https://github.com/DeepskyLog/DeepskyLog/issues/646)
+
 # DeepskyLog 5.0.47
 
 Corrected the text in the messages you receive when you earned a new DeepskyLog star. 
