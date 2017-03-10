@@ -1,0 +1,1 @@
+Along with observations, DeepskyLog now offers exporting object lists. This includes both predefined lists (like the Bambi or BOC lists) and personal observation lists.
