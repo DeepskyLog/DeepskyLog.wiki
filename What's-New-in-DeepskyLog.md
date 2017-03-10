@@ -1,9 +1,15 @@
+# DeepskyLog 5.0.49
+
+Along with observations, DeepskyLog now offers exporting object lists to SkySafari. This includes both predefined lists (like the Bambi or BOC lists) and personal observation lists.
+
++ Issue [#648](https://github.com/DeepskyLog/DeepskyLog/issues/648): Export object lists to SkySafari
+
 # DeepskyLog 5.0.48
 
 DeepskyLog now offers exporting your observations to SkySafari.
 The resulting .skylist file can be directly imported into Skysafari and contains your observations marked Observed, along with the date, location, optics used and description. 
 
-+ Issue [#646](https://github.com/DeepskyLog/DeepskyLog/issues/646)
++ Issue [#646](https://github.com/DeepskyLog/DeepskyLog/issues/646): Create Skysafari list directly from Deepskylog
 
 # DeepskyLog 5.0.47
 
