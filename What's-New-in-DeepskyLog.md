@@ -1,3 +1,7 @@
+# DeepskyLog 5.0.50
+
+Object list export now also includes latest observation date, if any. Thus, the user is able to see whether he or she has already observed objects on the list, from within Skysafari.
+
 # DeepskyLog 5.0.49
 
 Along with observations, DeepskyLog now offers exporting object lists to SkySafari. This includes both predefined lists (like the Bambi or BOC lists) and personal observation lists.
@@ -7,13 +11,13 @@ Along with observations, DeepskyLog now offers exporting object lists to SkySafa
 # DeepskyLog 5.0.48
 
 DeepskyLog now offers exporting your observations to SkySafari.
-The resulting .skylist file can be directly imported into Skysafari and contains your observations marked Observed, along with the date, location, optics used and description. 
+The resulting .skylist file can be directly imported into Skysafari and contains your observations marked Observed, along with the date, location, optics used and description.
 
 + Issue [#646](https://github.com/DeepskyLog/DeepskyLog/issues/646): Create Skysafari list directly from Deepskylog
 
 # DeepskyLog 5.0.47
 
-Corrected the text in the messages you receive when you earned a new DeepskyLog star. 
+Corrected the text in the messages you receive when you earned a new DeepskyLog star.
 
 + Issue [#625](https://github.com/DeepskyLog/DeepskyLog/issues/625)
 
@@ -31,7 +35,7 @@ You can now see the number of characters that you already used and can still use
 
 # DeepskyLog 5.0.44
 
-You can now select the Creative Common licenses to add to your sketches and drawings. 
+You can now select the Creative Common licenses to add to your sketches and drawings.
 
 ![](https://cloud.githubusercontent.com/assets/7261529/15608859/bd456ad8-241c-11e6-923f-58df24193c52.png)
 ![](https://cloud.githubusercontent.com/assets/7261529/15608861/bd5ef6a6-241c-11e6-8908-1a681a797c13.png)
@@ -173,7 +177,7 @@ Bug fix.
 
 ![changepassword](https://cloud.githubusercontent.com/assets/7261529/10791153/72c4b180-7d87-11e5-895d-9eb66628c323.png)
 
-See issue [#497](https://github.com/DeepskyLog/DeepskyLog/issues/497), issue [#508](https://github.com/DeepskyLog/DeepskyLog/issues/508), issue [#509](https://github.com/DeepskyLog/DeepskyLog/issues/509), issue [#444](https://github.com/DeepskyLog/DeepskyLog/issues/444) and issue [#449](https://github.com/DeepskyLog/DeepskyLog/issues/449). 
+See issue [#497](https://github.com/DeepskyLog/DeepskyLog/issues/497), issue [#508](https://github.com/DeepskyLog/DeepskyLog/issues/508), issue [#509](https://github.com/DeepskyLog/DeepskyLog/issues/509), issue [#444](https://github.com/DeepskyLog/DeepskyLog/issues/444) and issue [#449](https://github.com/DeepskyLog/DeepskyLog/issues/449).
 
 # DeepskyLog 5.0.19
 
@@ -258,7 +262,7 @@ See issue [#376](https://github.com/DeepskyLog/DeepskyLog/issues/376).
 # DeepskyLog 5.0.7
 
 + Made the sidebar cleaner.
-+ Fix the sidebar. When scrolling down, the sidebar will no longer move out of the page. 
++ Fix the sidebar. When scrolling down, the sidebar will no longer move out of the page.
 + Only show the logo the first time an observer visits the home page after a new version of DeepskyLog is available.
 + Add a link to the What's new page when clicking on the DeepskyLog logo.
 + Add tooltips to the icons.
@@ -316,21 +320,21 @@ New possibilities to sort and search the (many) tables of DeepskyLog:
 + Possible to move columns using drag&drop.
 + Less columns are shown at a first glance. You can still see all information by clicking the 'Show columns' button.
 
-These changes will be seen on almost all DeepskyLog columns. 
+These changes will be seen on almost all DeepskyLog columns.
 
 ![The new tablesorter options](https://github.com/DeepskyLog/Documents/blob/master/Images/Release%20Notes/5.0/tableSorter.png)
 
 ## Mobile devices
 
-DeepskyLog 5.0 will finally be usable on mobile devices such as smartphones and tablets. The user interface will adapt automatically when a smaller screen is used. 
+DeepskyLog 5.0 will finally be usable on mobile devices such as smartphones and tablets. The user interface will adapt automatically when a smaller screen is used.
 
 ![The mobile version of DeepskyLog](https://github.com/DeepskyLog/Documents/blob/master/Images/Release%20Notes/5.0/mobile.png)
 
 ## Reworked 'My locations' page.
 
-DeepskyLog 5.0 changes the way you work with observing sites. 
+DeepskyLog 5.0 changes the way you work with observing sites.
 
-+ The actual weather predictions (using ClearOutside) are shown for your observing sites. 
++ The actual weather predictions (using ClearOutside) are shown for your observing sites.
 
 ![Weather conditions for your observing sites](https://github.com/DeepskyLog/Documents/blob/master/Images/Release%20Notes/5.0/location1.png)
 
@@ -346,11 +350,11 @@ DeepskyLog 5.0 adds awards, implemented as DeepskyLog stars. Collect DeepskyLog 
 
 # What's new in DeepskyLog 4.3
 
-DeepskyLog 4.3 was released on January 19, 2012. 
+DeepskyLog 4.3 was released on January 19, 2012.
 
-## HTML 5 
+## HTML 5
 
-DeepskyLog 4.3 uses HTML 5. At this moment, this change is minor for the users, but in later versions, more and more HTML 5 features will be used. 
+DeepskyLog 4.3 uses HTML 5. At this moment, this change is minor for the users, but in later versions, more and more HTML 5 features will be used.
 However, some small changes are already visible in DeepskyLog 4.3. The pictures show how the new quick pick bar looks like (look for the cross to erase the search field!) and how nice error messages are displayed when a wrong value is entered in one of the forms. These changes are only visible in a recent, modern browser.
 Expect more changes showing the power of HTML 5 in DeepskyLog 4.4 and later!
 
@@ -360,7 +364,7 @@ Expect more changes showing the power of HTML 5 in DeepskyLog 4.4 and later!
 
 ## Google translate integration
 
-Are you interested in the descriptions of observers who logged their observations in a language you don't understand? Google translate is integrated in DeepskyLog 4.3 to help you. 
+Are you interested in the descriptions of observers who logged their observations in a language you don't understand? Google translate is integrated in DeepskyLog 4.3 to help you.
 When you see a description of an observation which is not in your language, a 'Translate'-button appears. Clicking this button, translates this observation. This translation will not be perfect, but most of the time, it will be good enough to understand.
 Thanks to this feature, native English (or French, German, even Icelandic) speakers can understand the 43000 observation which have a description in Dutch.
 
@@ -369,7 +373,7 @@ Thanks to this feature, native English (or French, German, even Icelandic) speak
 
 ## OpenAstronomyLog 2.1 compatibility
 
-DeepskyLog 4.3 is fully compatible with openAstronomyLog 2.1 (OAL 2.1). This makes it possible to exchange observations between different applications (Eye&Telescope, Observation Manager and DeepskyLog). 
+DeepskyLog 4.3 is fully compatible with openAstronomyLog 2.1 (OAL 2.1). This makes it possible to exchange observations between different applications (Eye&Telescope, Observation Manager and DeepskyLog).
 OAL 2.1 makes it possible to add pictures to the sessions. This can be a picture of the place where you observed, your observing buddies or an image of the night sky at the session location.
 
 ![](http://www.distant-targets.be/files/DSL/images/dsl43-5.jpg)
@@ -404,7 +408,7 @@ In DeepskyLog 4.3, you can see interesting graphs showing the number of observat
 
 ## Generate your own deep-sky atlas!
 
-DeepskyLog has an option to create your own deep-sky atlas! 
+DeepskyLog has an option to create your own deep-sky atlas!
 The overview atlas has pages of 20 degrees, and shows stars to magnitude 8, the lookup atlas has pages of 10 degrees, and shows stars to magnitude 11 and the detail atlas has pages of 5 degrees, and shows stars to magnitude 14.
 The atlases are personalized, showing which objects you have already seen and drawn and showing which objects someone else in DeepskyLog has already seen.
 
