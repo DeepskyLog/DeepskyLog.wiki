@@ -1,3 +1,11 @@
+# DeepskyLog 5.0.51
+
+Fixes some problems found by the deepsky database administrators.
+
++ Issue [#655](https://github.com/DeepskyLog/DeepskyLog/issues/655): RRO function doesn't seem to work properly
++ Issue [#654](https://github.com/DeepskyLog/DeepskyLog/issues/654): Catalogi drop-down box too small
+
+
 # DeepskyLog 5.0.50
 
 Object list export now also includes latest observation date, if any. Thus, the user is able to see whether he or she has already observed objects on the list, from within Skysafari.
