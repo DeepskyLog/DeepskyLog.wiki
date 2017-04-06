@@ -1,3 +1,9 @@
+# DeepskyLog 5.0.52
+
+In objects details, DeepskyLog now offers a preview in Aladin along with the object information. This preview gives an impression what the object looks like photographically. Of course, it will not look that way visually at the eyepiece. The Aladin preview can be zoomed, panned and maximised. Also, it offers different layers displaying the object taken from different imaging devices.
+
++ Issue [#660](https://github.com/DeepskyLog/DeepskyLog/issues/660): Show Aladin Light preview in object overview
+
 # DeepskyLog 5.0.51
 
 Fixes some problems found by the deepsky database administrators.
