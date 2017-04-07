@@ -77,7 +77,7 @@ Example:
 
 Example:
 
-`TYP;M 31;GALAX`
+`TYP;M 31;;GALAX`
  
 + **MG**: magnitude, if not known, the value to add is 99.9
 
@@ -95,7 +95,7 @@ Example:
 
 Example:
 
-`D1;M 31;600`
+`D1;M 31;;600`
  
 + **D2**: diameter 2 in arc seconds!
  
