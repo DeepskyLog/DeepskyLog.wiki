@@ -1,3 +1,12 @@
+# DeepskyLog 5.0.53
+
+Bugfix release!
+
++ Issue [#658](https://github.com/DeepskyLog/DeepskyLog/issues/658): Problem with the DeepskyLog Stars
++ Issue [#653](https://github.com/DeepskyLog/DeepskyLog/issues/653): Code TYP for catabase change CSV file fails --> wrong WIKI
++ Issue [#652](https://github.com/DeepskyLog/DeepskyLog/issues/652): Object Type "Double Star" appears 2 times in menu "selection"
++ Issue [#644](https://github.com/DeepskyLog/DeepskyLog/issues/644): Messier 1 shows "Taki Star atlas" in exponential frequency
+
 # DeepskyLog 5.0.52
 
 In objects details, DeepskyLog now offers a preview in Aladin along with the object information. This preview gives an impression what the object looks like photographically. Of course, it will not look that way visually at the eyepiece. The Aladin preview can be zoomed, panned and maximised. Also, it offers different layers displaying the object taken from different imaging devices.
