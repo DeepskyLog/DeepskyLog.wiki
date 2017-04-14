@@ -1,3 +1,7 @@
+# DeepskyLog 5.0.54
+
+Updated external libraries of DeepskyLog.
+
 # DeepskyLog 5.0.53
 
 Bugfix release!
