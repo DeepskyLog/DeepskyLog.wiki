@@ -113,6 +113,12 @@ Example:
 
 `NOC;object;catalog;index;type;constellation;ra;decl;mag;sb;diam1;diam2;pa` 
 
++ **DESC**: Object - [empty] - description text
+
+Example:
+
+`DESC;NGC 1;;NumberOneGalaxy`
+
 **The script stops when an empty line is encountered!!**
  
 ## Examples 
