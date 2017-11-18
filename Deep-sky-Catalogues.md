@@ -7,6 +7,7 @@ Now, many more astronomical catalogues exist that usually are the result of an a
 
 In addition to astronomical catalogues, DeepskyLog includes some popular observing programs like Caldwell or the Herschel 400 as 'catalogues', as well as objects named after their discoverer.
 
+***
 
 [Alphabetical Listing](#Alphabetical Listing)
 [Popular Catalogues](#Popular Catalogues)
