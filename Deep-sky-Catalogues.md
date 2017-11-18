@@ -8,20 +8,20 @@ Now, many more astronomical catalogues exist that usually are the result of an a
 In addition to astronomical catalogues, DeepskyLog includes some popular observing programs like Caldwell or the Herschel 400 as 'catalogues', as well as objects named after their discoverer.
 
 
-[Alphabetical Listing](#Alphabetical Listing) |
-[Popular Catalogues](#Popular Catalogues) |
-[Visual Catalogues](#Visual Catalogues) |
-[Non-visual Catalogues](#Non-visual Catalogues) |
+[Alphabetical Listing](#Alphabetical Listing)
+[Popular Catalogues](#Popular Catalogues)
+[Visual Catalogues](#Visual Catalogues)
+[Non-visual Catalogues](#Non-visual Catalogues)
 
 
 
-[Galactic Nebula](#Galactic Nebula) |
-[Dark Nebula](#Dark Nebula) |
-[Open Clusters](#Open Clusters) |
-[Planetary Nebula](#Planetary Nebula) |
-[Stars](#Stars) |
-[Globular Clusters](#Globular Clusters) |
-[Galaxies](#Galaxies) |
+[Galactic Nebula](#Galactic Nebula)
+[Dark Nebula](#Dark Nebula)
+[Open Clusters](#Open Clusters)
+[Planetary Nebula](#Planetary Nebula)
+[Stars](#Stars)
+[Globular Clusters](#Globular Clusters)
+[Galaxies](#Galaxies)
 [Galaxy Clusters](#Galaxy Clusters)
 
 ***
@@ -55,7 +55,7 @@ Catalogue      | Full Name                                  | Primary type of ob
 [Do](#Do)      | Dolidze                                    | open clusters           | 57      |1966
 [DoDz](#DoDz)  | Dolidze/Dzimselejsvili                     | open clusters           | 11      |
 [DUN](#DUN)    | Dunlop Double Stars in the Southern Hemisphere | double stars            | 256     |1829
-[Dunlop][#Dunlop]| Dunlop nebulae and star clusters in the Southern Hemisphere | nebulae |629    |1828
+[Dunlop](#Dunlop)| Dunlop nebulae and star clusters in the Southern Hemisphere | nebulae |629    |1828
 [DWB](#DWB)    | Dickel, Wendker, Bieritz: The Cygnus X region  | galactic nebulae        | 193     |1969
 [ES](#ES)      | Rev. T.E. Espin                            | double stars            | 2736        |1876 - 1930
 [ESO](#ESO)    | ESO / Uppsala survey of the ESO (B) Atlas  | galaxies, planetary nebulae, clusters | 18.000 |1974 - 1981
