@@ -9,21 +9,21 @@ In addition to astronomical catalogues, DeepskyLog includes some popular observi
 
 ***
 
-[Alphabetical Listing](#Alphabetical Listing)
-[Popular Catalogues](#Popular Catalogues)
-[Visual Catalogues](#Visual Catalogues)
-[Non-visual Catalogues](#Non-visual Catalogues)
+[Alphabetical Listing](#Alphabetical_Listing)
+[Popular Catalogues](#Popular_Catalogues)
+[Visual Catalogues](#Visual_Catalogues)
+[Non-visual Catalogues](#Non-visual_Catalogues)
 
 
 
-[Galactic Nebula](#Galactic Nebula)
-[Dark Nebula](#Dark Nebula)
-[Open Clusters](#Open Clusters)
-[Planetary Nebula](#Planetary Nebula)
+[Galactic Nebula](#Galactic_Nebula)
+[Dark Nebula](#Dark_Nebula)
+[Open Clusters](#Open_Clusters)
+[Planetary Nebula](#Planetary_Nebula)
 [Stars](#Stars)
-[Globular Clusters](#Globular Clusters)
+[Globular Clusters](#Globular_Clusters)
 [Galaxies](#Galaxies)
-[Galaxy Clusters](#Galaxy Clusters)
+[Galaxy Clusters](#Galaxy_Clusters)
 
 ***
 
