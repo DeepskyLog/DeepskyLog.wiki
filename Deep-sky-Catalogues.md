@@ -9,25 +9,26 @@ In addition to astronomical catalogues, DeepskyLog includes some popular observi
 
 ***
 
-[Alphabetical Listing](#Alphabetical_Listing)
-[Popular Catalogues](#Popular_Catalogues)
-[Visual Catalogues](#Visual_Catalogues)
-[Non-visual Catalogues](#Non-visual_Catalogues)
+[Alphabetical Listing](#Alphabetical_Listing)|
+[Popular Catalogues](#Popular_Catalogues)|
+[Visual Catalogues](#Visual_Catalogues)|
+[Non-visual Catalogues](#Non-visual_Catalogues)|
 
 
 
-[Galactic Nebula](#Galactic_Nebula)
-[Dark Nebula](#Dark_Nebula)
-[Open Clusters](#Open_Clusters)
-[Planetary Nebula](#Planetary_Nebula)
-[Stars](#Stars)
-[Globular Clusters](#Globular_Clusters)
-[Galaxies](#Galaxies)
-[Galaxy Clusters](#Galaxy_Clusters)
+[Galactic Nebula](#Galactic_Nebula)|
+[Dark Nebula](#Dark_Nebula)|
+[Open Clusters](#Open_Clusters)|
+[Planetary Nebula](#Planetary_Nebula)|
+[Stars](#Stars)|
+[Globular Clusters](#Globular_Clusters)|
+[Galaxies](#Galaxies)|
+[Galaxy Clusters](#Galaxy_Clusters)|
+
 
 ***
 
-## Alphabetical Listing <a name="Alphabetical Listing"></a>
+## Alphabetical Listing <a name="Alphabetical_Listing"></a>
 
 Catalogue      | Full Name                                  | Primary type of objects | Objects | Published
 -------------- | -------------------                        | ----------------------- | ------- |----------
@@ -98,7 +99,7 @@ Catalogue      | Full Name                                  | Primary type of ob
 [3C](#3C)      | Third Cambridge Catalogue of Radio Sources | radio sources           |         |1959 - 1983
 
 
-## Popular Catalogues <a name="Popular Catalogues"></a>
+## Popular Catalogues <a name="Popular_Catalogues"></a>
 
 ****M: Messier List <a name="M"></a>****
 > Charles Messier (26 June 1730 – 12 April 1817) was a French astronomer and comet hunter. Using a 100mm refractor in Paris, his discovered 13 comets, but he is more famous today for the catalogue he compiled of fixed diffuse objects that could be mistaken for comets. The first edition of Messier's catalogue was published in 1774 and contained 45 objects, including 28 objects that were previously observed by other astronomers (like M45: the Pleiades). His final version was published in 1781 and included 103 objects. However, in the 20th century observation of seven more objects was attributed to Messier or his assistant Pierrre Méchain, so these objects were added to the now-used Messier list of 110 objects.
@@ -139,9 +140,9 @@ Catalogue      | Full Name                                  | Primary type of ob
 
 
 
-## Visual Catalogues <a name="Visual Catalogues"></a>
+## Visual Catalogues <a name="Visual_Catalogues"></a>
 
-### Galactic Nebula <a name="Galactic Nebula"></a>
+### Galactic Nebula <a name="Galactic_Nebula"></a>
 
 ****Ced: Cederblad <a name="Ced"></a>****
 > A Catalogue of bright diffuse Galactic nebulae compiled when investigating the spatial distribution and the geometrical properties of bright diffuse Galactic nebulae. It is a mostly complete compilation of the knowledge about bright galactic nebulae around 1945.
@@ -188,7 +189,7 @@ Catalogue      | Full Name                                  | Primary type of ob
 
 
 
-### Dark Nebula <a name="Dark Nebula"></a>
+### Dark Nebula <a name="Dark_Nebula"></a>
 
 ****B: Barnard, catalogue of 369 Dark Objects in the Sky  <a name="B"></a>****
 > Edward Emerson Barnard (1857 - 1923) was a gifted observational astronomer who discovered 15 comets. He was a pioneering astrophotographer, using amoung others the Yerkes 40" refractor. In 1916 he was the first to measure the high proper motion of a red-dwarf star that was subsequently named 'barnard star' in his honour. Following an early version published in 1919 with 182 objects,  Barnard's final list of dark nebula was published in 1927, 4 years after his death.
@@ -203,7 +204,7 @@ Catalogue      | Full Name                                  | Primary type of ob
 
 
 
-### Open clusters <a name="Open Clusters"></a>
+### Open clusters <a name="Open_Clusters"></a>
 
 ***Alessi: <a name="Alessi"></a>****
 > 
@@ -312,7 +313,7 @@ of astronomical instruments now being in Chile.
 * Bibcode: [1930LicOB.420..154T](http://adsabs.harvard.edu/abs/1930LicOB.420..154T)  (table 16)
 
 
-### Planetary Nebula <a name="Planetary Nebula"></a>
+### Planetary Nebula <a name="Planetary_Nebula"></a>
 
 ****Abell: Abell Catalog of Planetary Nebulae <a name="Abell"></a>****
 > This is a list of 86 planetary nebula identified by George Abell on the plates of the [first Palomar Observatory Sky Survey](http://adsabs.harvard.edu/abs/1959ASPL....8..121A). Abell 11, 32, 76, 85 were later not confirmed as planetary nebula. Notable entries include the Medusa Nebula (Abell 21) and Abell 39. This list is not to be confused with the Abell catalogue of rich clusters of galaxies (acronym AGC or AGO).
@@ -339,7 +340,7 @@ of astronomical instruments now being in Chile.
 > A British amateur astronomer who assisted Rev. Thomas William Webb with the compilation of the famous book Celestial Objects for Common Telescopes. He discovered many nebulas, variable stars, and more than 2500 double stars, including Nova Lacerta in 1910. 
 
 
-### Globular Clusters  <a name="Globular Clusters"></a>
+### Globular Clusters  <a name="Globular_Clusters"></a>
 
 ****G: Globular Clusters in M31, from the Atlas of the Andromeda Galaxy <a name="G"></a>****
 > Edwin Hubble was the first to provisionally identify 140 nebulous objects in M31 as globular clusters, using the 100" Mount Wilson telescope (bibcode [1932ApJ....76...44H](http://adsabs.harvard.edu/abs/1932ApJ....76...44H)). As of 2012, 245 globular clusters have been confirmed, but many more candidates are listed. Among amateur astronomers, the most-used reference is the Atlas of the Andromeda Galaxy by Paul W. Hodge published in 1981. It indicates the location of 355 globular clusters on plates of the 4m Kitt Peak telescope, preceded by the letter 'G'. 
@@ -409,7 +410,7 @@ The original Arp Atlas of Peculiar Galaxies is reproduced on [Caltech's Level 5]
 
 
 
-### Galaxy Groups and Clusters  <a name="Galaxy Clusters"></a> 
+### Galaxy Groups and Clusters  <a name="Galaxy_Clusters"></a> 
 
 ****AGC: Abell Catalog of rich clusters of galaxies <a name="AGC"></a>****
 > This catalogue is the best known work of George O. Abell. The original catalogue of 1958 listed 2712 rich clusters of at galaxies, found during the first Palomar Observatory Sky Survey on plates taken with the 48" Schmidt telescope. The catalog was subsequently extended to include clusters at the southern hemisphere, collected from a survey of UK 1.2m Schmidt telescope and now includes 4073 galaxy clusters with at least 30 members.
@@ -436,7 +437,7 @@ The full atlas of compact groups can be found in Bibcode [1993ApL....29....1H](h
 * Bibcode: [1976A%26AS...23..109R] (http://adsabs.harvard.edu/abs/1976A%26AS...23..109R)
 
 
-### Other  <a name="Other Catelogues"></a> 
+### Other  <a name="Other_Catelogues"></a> 
 
 ****Dunlop : A Catalogue of nebulae and clusters of stars in the southern hemisphere, observed at Paramatta in New South Wales <a name="Dunlop"></a>****
 > Between april 27 and november 24, 1826, Scottish astronomer James Dunlop discovered 629 nebulae and star clusters, while simultaneously cataloguing 254 double stars. He received the gold medal of the astronomical society of london and was appointed government astronomer. Some years later however, John Herschell was able to only find 'one third' of the objects listed. Positions proved to be unreliable, descriptions to be inaccurate, and many nebulous objects were probably due to the small self-made telescope he used. It was later found that 355 of the objects do actually exist, so Dunlop really is the discover of many of the famous southern open star clusters, globular clusters, bright nebulae and planetary nebulae.
@@ -445,7 +446,7 @@ The full atlas of compact groups can be found in Bibcode [1993ApL....29....1H](h
 > Catalog of 84 emission nebulae published by the Australian astronomer Colin Stanley Gum of the Mount Stromlo Observatory using wide field photography. Similar catalogs include the Sharpless catalog and the RCW catalog, and many of the Gum objects are repeated in these other catalogs. The Gum Nebula is named for Gum, who discovered it as Gum 12
 
 
-## Non-visual Catalogues  <a name="Non-visual Catalogues"></a>
+## Non-visual Catalogues  <a name="Non-visual_Catalogues"></a>
 
 ****Ter: Terzan <a name="Ter"></a>****
 > French Astronomer Agop Terzan discovered 11 globular clusters in the infrared. They are all heavily obscured and situated near the Galactic Center. The original Terzan 11 was a rediscovery of Terzan 5; newer lists therefore renumber the original Terzan 12 as Terzan 11. Terzan 7 and 8 are probably members of the Sagittarius Dwarf Elliptical Galaxy.
