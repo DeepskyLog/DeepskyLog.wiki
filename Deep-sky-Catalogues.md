@@ -9,21 +9,21 @@ In addition to astronomical catalogues, DeepskyLog includes some popular observi
 
 ***
 
-[Alphabetical Listing](#Alphabetical_Listing)|
-[Popular Catalogues](#Popular_Catalogues)|
-[Visual Catalogues](#Visual_Catalogues)|
-[Non-visual Catalogues](#Non-visual_Catalogues)|
+[Alphabetical Listing ](#Alphabetical_Listing) |
+[Popular Catalogues ](#Popular_Catalogues) |
+[Visual Catalogues ](#Visual_Catalogues) |
+[Non-visual Catalogues ](#Non-visual_Catalogues) |
 
 
 
-[Galactic Nebula](#Galactic_Nebula)|
-[Dark Nebula](#Dark_Nebula)|
-[Open Clusters](#Open_Clusters)|
-[Planetary Nebula](#Planetary_Nebula)|
-[Stars](#Stars)|
-[Globular Clusters](#Globular_Clusters)|
-[Galaxies](#Galaxies)|
-[Galaxy Clusters](#Galaxy_Clusters)|
+[Galactic Nebula ](#Galactic_Nebula) |
+[Dark Nebula ](#Dark_Nebula) |
+[Open Clusters ](#Open_Clusters) |
+[Planetary Nebula ](#Planetary_Nebula) |
+[Stars ](#Stars) |
+[Globular Clusters ](#Globular_Clusters)|
+[Galaxies ](#Galaxies)|
+[Galaxy Clusters ](#Galaxy_Clusters)|
 
 
 ***
@@ -206,7 +206,7 @@ Catalogue      | Full Name                                  | Primary type of ob
 
 ### Open clusters <a name="Open_Clusters"></a>
 
-***Alessi: <a name="Alessi"></a>****
+****Alessi: <a name="Alessi"></a>****
 > 
 
 * Bibcode: [2002A%26A...389..871D](http://adsabs.harvard.edu/abs/2002A%26A...389..871D)
@@ -348,8 +348,8 @@ of astronomical instruments now being in Chile.
 * The full Atlas of the Andromeda Galaxy is reproduced on [Caltech's level 5](https://ned.ipac.caltech.edu/level5/ANDROMEDA_Atlas/frames.html).
 * Bibcode: [1981aag..book.....H](http://adsabs.harvard.edu/abs/1981aag..book.....H) and [1983PASP...95...20H](http://adsabs.harvard.edu/abs/1983PASP...95...20H)
 
-**** Pal: Palomar Globular Clusters <a name="Pal"></a>****
-The Palomar Clusters were discovered on the plates of the Palomar Observatory Sky Survey. They were catalogued by George Abell but naming them Palomar should probably be credited to Helen Sawyer Hogg. The initial list included just 13 clusters with Pal 14 and Pal 15 added later.
+****Pal: Palomar Globular Clusters <a name="Pal"></a>****
+> The Palomar Clusters were discovered on the plates of the Palomar Observatory Sky Survey. They were catalogued by George Abell but naming them Palomar should probably be credited to Helen Sawyer Hogg. The initial list included just 13 clusters with Pal 14 and Pal 15 added later.
 
 * Bibcode (1955): [1955PASP...67..258A](http://adsabs.harvard.edu/abs/1955PASP...67..258A)
 
@@ -420,8 +420,7 @@ The original Arp Atlas of Peculiar Galaxies is reproduced on [Caltech's Level 5]
 
 
 ****HCG: Hickson's Compact Groups of Galaxies <a name="HCG"></a>****
-Paul Hickson published data on 463 galaxies in 100 compact groups of galaxies that were identified by a systematic search of the Palomar Observatory Sky Survey red prints. Each group contains four or more galaxies, has an estimated mean surface brightness brighter than 26.0 magnitude per arcsec^2 and are isolated from other galaxies.
-
+> Paul Hickson published data on 463 galaxies in 100 compact groups of galaxies that were identified by a systematic search of the Palomar Observatory Sky Survey red prints. Each group contains four or more galaxies, has an estimated mean surface brightness brighter than 26.0 magnitude per arcsec^2 and are isolated from other galaxies.
 The full atlas of compact groups can be found in Bibcode [1993ApL....29....1H](http://cdsads.u-strasbg.fr/cgi-bin/nph-bib_query?1993ApL....29....1H&db_key=AST&nosetcookie=1). Other original references are:
 
 * Bibcode (1982): [1982ApJ...255..382H](http://adsabs.harvard.edu/abs/1982ApJ...255..382H)
