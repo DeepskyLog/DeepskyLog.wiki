@@ -1,3 +1,7 @@
+# DeepskyLog 2018.1
+
++ When the import of a CSV file with observation has problems, not only an error message is given, but the problems are also shown.
+
 # DeepskyLog 5.0.54
 
 Updated external libraries of DeepskyLog.
