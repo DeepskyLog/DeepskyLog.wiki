@@ -1,6 +1,19 @@
+# DeepskyLog 2018.2
+
+A lot of changes in the import of OAL files. It should now be possible to add OAL files from SkySafari and DeepskyPlanner, and double observations will no longer be added.
+The handling of double observations during CSV import has also improved.
+
++ Issue [#684](https://github.com/DeepskyLog/DeepskyLog/issues/684): Show the status after the OAL import. 
++ Issue [#683](https://github.com/DeepskyLog/DeepskyLog/issues/683): Adapt instrument: Both focal length and F/D value are needed.
++ Issue [#678](https://github.com/DeepskyLog/DeepskyLog/issues/678): Clean up deepsky/control/add_xml_observations.php #678
++ Issue [#673](https://github.com/DeepskyLog/DeepskyLog/issues/673): Make the OAL import work when oal:observationTargetType is set for the object type.
++ Issue [#672](https://github.com/DeepskyLog/DeepskyLog/issues/672): Problem importing an openAstronomylog file from skySafari
++ Issue [#460](https://github.com/DeepskyLog/DeepskyLog/issues/460): Import observations does not recognise all double observations
++ Issue [#196](https://github.com/DeepskyLog/DeepskyLog/issues/196): Rework the addition of objects during oal import.
+
 # DeepskyLog 2018.1
 
-+ When the import of a CSV file with observation has problems, not only an error message is given, but the problems are also shown.
+When the import of a CSV file with observation has problems, not only an error message is given, but the problems are also shown.
 
 # DeepskyLog 5.0.54
 
