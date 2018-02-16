@@ -1,3 +1,9 @@
+# DeepskyLog 2018.2.1
+
+Bugfix release.
+
++ Issue [#689](https://github.com/DeepskyLog/DeepskyLog/issues/689): Observations in local time without a time end up in the year 0.
+
 # DeepskyLog 2018.2
 
 A lot of changes in the import of OAL files. It should now be possible to add OAL files from SkySafari and DeepskyPlanner, and double observations will no longer be added.
