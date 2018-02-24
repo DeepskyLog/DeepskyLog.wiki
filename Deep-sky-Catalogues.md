@@ -84,7 +84,8 @@ Catalogue      | Full Name                                  | Primary type of ob
 [Pal](#Pal)    | Palomar Globular Clusters                  | globular clusters       | 15 | 
 [PGC](#PGC)    | Principal Galaxies Catalogue               | galaxies                | 983.261 | 1989, 2003
 [Pismis](#Pismis)| Pismis                                   | open clusters           |         |
-[PK](#PK)      | Catalogue of galactic planetary nebulae [by] Luboš Perek [and] Luboš Kohoutek
+[PK](#PK)      | Perek - Kohoutek    | planetary nebula        | 1510    |1967
+[Renou](#Renou)| List of asterisms     | asterisms        | 63    |
 [Rose](#Rose)  | Rose catalogue of southern clusters of galaxies | galaxy clusters |124|1976
 [Roslund](#Roslund)| Roslund                                | open clusters           | 7       |1930
 [Ru](#Ru)      | Ruprecht                                   | open clusters           | 116     |1966
@@ -96,6 +97,8 @@ Catalogue      | Full Name                                  | Primary type of ob
 [Tr](#Tr)      | Trümpler                                   | open clusters           | 37      |1930
 [UGC](#UGC)    | Uppsala General Catalogue of galaxies      | galaxies                | 12.921  |1973
 [vdBC](#vdB)   | van den Bergh                              | stars with nebulosity   | 158     |1966
+[VV](#VV)      | Vorontsov-Velyaminov | PN; GX| |
+[VY](#Vy)      | Vyssotsky - four new planetary nebula | planetary nebula | 4 | 1942
 [2MASX](#2MASX)|   |   |   |
 [3C](#3C)      | Third Cambridge Catalogue of Radio Sources | radio sources           |         |1959 - 1983
 
@@ -324,10 +327,22 @@ of astronomical instruments now being in Chile.
 
 
 ****PK: Catalogue of galactic planetary nebulae - Perek & Kohoutek <a name="PK"></a>****
-This catalogue of planetary nebulas initially was a book by Luboš Perek and Luboš Kohoutekwas published by the Prague academy of sciences in 1967 under the title "Katalog galaktických planetárních mlhovin" (in Czech Language). The catalogue has been updated several times, last in 2000 in Abhandlungen aus der Hamburger Sternwarte (Band XII, Teil 1 and 2). Included in this catalogue are those objects classified as PNe and given in published lists. Selection criteria also allow for objects listed as symbiotic stars (occurring simultaneously wth a planetary nebula) or proto-planetary nebula in the catalogue.
+> This catalogue of planetary nebulas initially was a book by Luboš Perek and Luboš Kohoutekwas published by the Prague academy of sciences in 1967 under the title "Katalog galaktických planetárních mlhovin" (in Czech Language). The catalogue has been updated several times, last in 2000 in Abhandlungen aus der Hamburger Sternwarte (Band XII, Teil 1 and 2). Included in this catalogue are those objects classified as PNe and given in published lists. Selection criteria also allow for objects listed as symbiotic stars (occurring simultaneously wth a planetary nebula) or proto-planetary nebula in the catalogue.
 
 * Bibcode (1967): [1967cgpn.book.....P](http://adsabs.harvard.edu/abs/1967cgpn.book.....P) 
-* Updated Version (2000): (http://www.hs.uni-hamburg.de/DE/Ins/Per/Kohoutek/kohoutek/WEBcgpn2/text2/index.html)
+* Updated Version (2000): [ISSN 0374-1583](http://www.hs.uni-hamburg.de/DE/Ins/Per/Kohoutek/kohoutek/WEBcgpn2/text2/index.html)
+
+****VV: Vorontsov-Velyaminov Atlas of interacting galaxies <a name="VV"></a>****
+> Boris Aleksandrovich Vorontsov-Velyaminov was a Russian astrophysicist who compiled a catalogue of what are now known as Vorontsov-Velyaminov galaxies, as well as a larger and more general catalogue of galaxies (the Morphological Catalogue of Galaxies). He also studied and classified planetary nebulae.
+
+* Bibcode (1934): [1934AZh....11...40V](http://adsabs.harvard.edu/abs/1934AZh....11...40V)
+
+****VY: Catalogue of galactic planetary nebulae - Perek & Kohoutek <a name="PK"></a>****
+> List of four planetary nebula from Alexander Nikolayevich Vyssotsky, found accidentally on plates of the 10-inch prismatic Cooke camera. Dr. Vyssotsky is otherwise best known for a catalog with five lists of stars entitled "Dwarf M Stars Found Spectrophotometrically".
+
+* Bibcode (1942): [1942PASP...54..152V](http://adsabs.harvard.edu/abs/1942PASP...54..152V) 
+
+
 
 ### Stars <a name="Stars"></a>
 
@@ -451,6 +466,8 @@ The full atlas of compact groups can be found in Bibcode [1993ApL....29....1H](h
 ****Gum : A study of diffuse southern H-alpha nebulae <a name="Gum"></a>****
 > Catalog of 84 emission nebulae published by the Australian astronomer Colin Stanley Gum of the Mount Stromlo Observatory using wide field photography. Similar catalogs include the Sharpless catalog and the RCW catalog, and many of the Gum objects are repeated in these other catalogs. The Gum Nebula is named for Gum, who discovered it as Gum 12
 
+****Renou : Catalogue of asterisms <a name="Renou></a>****
+> Amateur astronomer Alexandre Renou has specialised in the discovery of non-previously catalogued asterisms. De catalogus bevat momenteel ruim 60 asterismen.
 
 ## Non-visual Catalogues  <a name="Non-visual_Catalogues"></a>
 
