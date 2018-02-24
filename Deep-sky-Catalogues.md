@@ -332,12 +332,12 @@ of astronomical instruments now being in Chile.
 * Bibcode (1967): [1967cgpn.book.....P](http://adsabs.harvard.edu/abs/1967cgpn.book.....P) 
 * Updated Version (2000): [ISSN 0374-1583](http://www.hs.uni-hamburg.de/DE/Ins/Per/Kohoutek/kohoutek/WEBcgpn2/text2/index.html)
 
-****VV: Vorontsov-Velyaminov Atlas of interacting galaxies <a name="VV"></a>****
+****VV: Vorontsov-Velyaminov <a name="VV"></a>****
 > Boris Aleksandrovich Vorontsov-Velyaminov was a Russian astrophysicist who compiled a catalogue of what are now known as Vorontsov-Velyaminov galaxies, as well as a larger and more general catalogue of galaxies (the Morphological Catalogue of Galaxies). He also studied and classified planetary nebulae.
 
 * Bibcode (1934): [1934AZh....11...40V](http://adsabs.harvard.edu/abs/1934AZh....11...40V)
 
-****VY: Catalogue of galactic planetary nebulae - Perek & Kohoutek <a name="PK"></a>****
+****VY: Alexander Vyssotsky <a name="VY"></a>****
 > List of four planetary nebula from Alexander Nikolayevich Vyssotsky, found accidentally on plates of the 10-inch prismatic Cooke camera. Dr. Vyssotsky is otherwise best known for a catalog with five lists of stars entitled "Dwarf M Stars Found Spectrophotometrically".
 
 * Bibcode (1942): [1942PASP...54..152V](http://adsabs.harvard.edu/abs/1942PASP...54..152V) 
