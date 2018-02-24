@@ -84,6 +84,7 @@ Catalogue      | Full Name                                  | Primary type of ob
 [Pal](#Pal)    | Palomar Globular Clusters                  | globular clusters       | 15 | 
 [PGC](#PGC)    | Principal Galaxies Catalogue               | galaxies                | 983.261 | 1989, 2003
 [Pismis](#Pismis)| Pismis                                   | open clusters           |         |
+[PK](#PK)      | Catalogue of galactic planetary nebulae [by] Luboš Perek [and] Luboš Kohoutek
 [Rose](#Rose)  | Rose catalogue of southern clusters of galaxies | galaxy clusters |124|1976
 [Roslund](#Roslund)| Roslund                                | open clusters           | 7       |1930
 [Ru](#Ru)      | Ruprecht                                   | open clusters           | 116     |1966
@@ -321,6 +322,12 @@ of astronomical instruments now being in Chile.
 * Bibcode (1955): [1955PASP...67..258A](http://adsabs.harvard.edu/abs/1955PASP...67..258A) 
 * Bibcode (1966): [1966ApJ...144..259A](http://adsabs.harvard.edu/abs/1966ApJ...144..259A)
 
+
+****PK: Catalogue of galactic planetary nebulae - Perek & Kohoutek <a name="PK"></a>****
+This catalogue of planetary nebulas initially was a book by Luboš Perek and Luboš Kohoutekwas published by the Prague academy of sciences in 1967 under the title "Katalog galaktických planetárních mlhovin" (in Czech Language). The catalogue has been updated several times, last in 2000 in Abhandlungen aus der Hamburger Sternwarte (Band XII, Teil 1 and 2). Included in this catalogue are those objects classified as PNe and given in published lists. Selection criteria also allow for objects listed as symbiotic stars (occurring simultaneously wth a planetary nebula) or proto-planetary nebula in the catalogue.
+
+* Bibcode (1967): [1967cgpn.book.....P](http://adsabs.harvard.edu/abs/1967cgpn.book.....P) 
+* Updated Version (2000): (http://www.hs.uni-hamburg.de/DE/Ins/Per/Kohoutek/kohoutek/WEBcgpn2/text2/index.html)
 
 ### Stars <a name="Stars"></a>
 
