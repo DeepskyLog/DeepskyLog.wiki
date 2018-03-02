@@ -1,3 +1,11 @@
+# DeepskyLog 2018.3
+
+Fixed an ugly bug when adapting a site. It was possible to end up in the middle of the ocean (coordinates 0.0, 0.0) when only the limiting magnitude or the surface brightness was changed.
+
++ Issue [#694](https://github.com/DeepskyLog/DeepskyLog/issues/694): When updating a location, the longitude and latitude are set to 0.0
++ Issue [#700](https://github.com/DeepskyLog/DeepskyLog/issues/700): Clean up lib/setup/vars.php
++ Issue [#703](https://github.com/DeepskyLog/DeepskyLog/issues/703): Clean up common/content/change_site.php 
+
 # DeepskyLog 2018.2.1
 
 Bugfix release.
