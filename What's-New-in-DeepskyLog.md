@@ -1,3 +1,9 @@
+# DeepskyLog 2018.3.1
+
+Bugfix release.
+
++ Issue [#705](https://github.com/DeepskyLog/DeepskyLog/issues/705): Problem with uploading observations in .csv format
+
 # DeepskyLog 2018.3
 
 Fixed an ugly bug when adapting a site. It was possible to end up in the middle of the ocean (coordinates 0.0, 0.0) when only the limiting magnitude or the surface brightness was changed.
