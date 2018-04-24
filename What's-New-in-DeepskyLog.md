@@ -1,3 +1,7 @@
+# DeepskyLog 2018.4.1
+
++ Fixed problems with creating pdf files after the update of the php-pdf library.
+
 # DeepskyLog 2018.4
 
 + Updated all external libraries to make DeepskyLog up to date again.
