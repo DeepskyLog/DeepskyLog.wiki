@@ -1,3 +1,8 @@
+# DeepskyLog 2018.4
+
++ Updated all external libraries to make DeepskyLog up to date again.
++ Issue [#674](https://github.com/DeepskyLog/DeepskyLog/issues/674): Problem to import an object list into SkySafari
+
 # DeepskyLog 2018.3.1
 
 Bugfix release.
