@@ -1,3 +1,7 @@
+# DeepskyLog 2018.4.2
+
++ Fixed problems when the observer tries to create a pdf report.
+
 # DeepskyLog 2018.4.1
 
 + Fixed problems with creating pdf files after the update of the php-pdf library.
