@@ -1,3 +1,7 @@
+# DeepskyLog 2018.5
+
++ Issue [#713](https://github.com/DeepskyLog/DeepskyLog/issues/713): Show tweets on the main page of DeepskyLog
+
 # DeepskyLog 2018.4.2
 
 + Fixed problems when the observer tries to create a pdf report.
