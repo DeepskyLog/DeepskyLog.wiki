@@ -1,3 +1,12 @@
+# DeepskyLog 2018.9
+
++ Issue [#711](https://github.com/DeepskyLog/DeepskyLog/issues/711): Add estimate of sky quality from www.lightpollutionmap.info to the location page. 
++ Issue [#731](https://github.com/DeepskyLog/DeepskyLog/issues/731): Adding a location does not work at all
++ Issue [#730](https://github.com/DeepskyLog/DeepskyLog/issues/730): Adding new observing location: Google maps crashes when scrolling
++ Issue [#364](https://github.com/DeepskyLog/DeepskyLog/issues/364): Translate the new strings for DeepskyLog 5.0.
++ Issue [#419](https://github.com/DeepskyLog/DeepskyLog/issues/419): Think of a way to make translation of DeepskyLog easier.
++ Add a link to the instagram page of deepskylog.be
+
 # DeepskyLog 2018.5
 
 + Issue [#713](https://github.com/DeepskyLog/DeepskyLog/issues/713): Show tweets on the main page of DeepskyLog
