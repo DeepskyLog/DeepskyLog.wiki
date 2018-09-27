@@ -1,7 +1,9 @@
 # DeepskyLog 2018.9
 
++ Integration with lightpollutionmap.info: Watch the movie!
 [![Integration with lightpollutionmap.info](http://img.youtube.com/vi/DKP445fPv3Q/0.jpg)](http://www.youtube.com/watch?v=DKP445fPv3Q)
 
++ DeepskyLog 2018.9 is also available in Spanish: Watch the movie!
 [![DeepskyLog 2018.9 is also available in Spanish](http://img.youtube.com/vi/glskNeCP0mQ/0.jpg)](http://www.youtube.com/watch?v=glskNeCP0mQ)
 
 + Issue [#711](https://github.com/DeepskyLog/DeepskyLog/issues/711): Add estimate of sky quality from www.lightpollutionmap.info to the location page. 
