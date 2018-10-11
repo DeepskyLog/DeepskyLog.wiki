@@ -1,3 +1,10 @@
+# DeepskyLog 2018.10
+
++ Add binoculars with changeable eyepieces and other improvements when adding instruments: Watch the movie!
+[![Adding binoculars with exchangeable eyepieces in DeepskyLog 2018.10](http://img.youtube.com/vi/L6WINmQZ38U/0.jpg)](https://www.youtube.com/watch?v=L6WINmQZ38U)
+
++ Issue [#743](https://github.com/DeepskyLog/DeepskyLog/issues/743): DeepskyLog should allow binoculars with changeable eyepieces
+
 # DeepskyLog 2018.9
 
 + Integration with lightpollutionmap.info: Watch the movie!
