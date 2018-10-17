@@ -1,7 +1,7 @@
 # DeepskyLog 2018.10.2
 
 + DeepskyLog shows more information on the statistics page: Watch the movie!
-[![Showing more information in the statistics page](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)
+[![Showing more information in the statistics page](http://img.youtube.com/vi/MIoqFE8m7tQ/0.jpg)](https://www.youtube.com/watch?v=MIoqFE8m7tQ)
 
 + Issue [#747](https://github.com/DeepskyLog/DeepskyLog/issues/747): More information on the statistics page
 
