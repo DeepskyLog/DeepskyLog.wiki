@@ -1,3 +1,10 @@
+# DeepskyLog 2018.10.2
+
++ DeepskyLog shows more information on the statistics page: Watch the movie!
+[![Showing more information in the statistics page](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)
+
++ Issue [#747](https://github.com/DeepskyLog/DeepskyLog/issues/747): More information on the statistics page
+
 # DeepskyLog 2018.10
 
 + Add binoculars with changeable eyepieces and other improvements when adding instruments: Watch the movie!
