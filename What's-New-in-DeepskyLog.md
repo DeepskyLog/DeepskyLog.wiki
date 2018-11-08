@@ -2,7 +2,7 @@
 
 + DeepskyLog adds a new overview page showing the drawings of of given observer: Watch the movie!
 
-[![Showing more information in the statistics page](http://img.youtube.com/vi/a20TorYRnI/0.jpg)](https://youtu.be/-a20TorYRnI)
+[![Showing more information in the statistics page](http://img.youtube.com/vi/-a20TorYRnI/0.jpg)](https://youtu.be/-a20TorYRnI)
 
 
 
