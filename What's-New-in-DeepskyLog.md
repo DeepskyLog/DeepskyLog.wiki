@@ -1,3 +1,11 @@
+# DeepskyLog 2018.11
+
++ DeepskyLog adds a new overview page showing the drawings of of given observer: Watch the movie!
+
+[![Showing more information in the statistics page](http://img.youtube.com/vi/a20TorYRnI/0.jpg)](https://youtu.be/-a20TorYRnI)
+
+
+
 # DeepskyLog 2018.10.2
 
 + DeepskyLog shows more information on the statistics page: Watch the movie!
