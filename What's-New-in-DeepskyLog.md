@@ -1,3 +1,7 @@
+# DeepskyLog 2019.1
+
++ Issue [#764](https://github.com/DeepskyLog/DeepskyLog/issues/764): Deepsky Stars for Herschel400-II not working
+
 # DeepskyLog 2018.11
 
 + DeepskyLog adds a new overview page showing the drawings of of given observer: Watch the movie!
