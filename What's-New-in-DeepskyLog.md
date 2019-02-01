@@ -1,3 +1,10 @@
+# DeepskyLog 2019.2
+
++ Issue [#766](https://github.com/DeepskyLog/DeepskyLog/issues/766): Add a night mode CSS
+
+[![DeepskyLog Night Mode](http://img.youtube.com/vi/Ds34zGLV2Bo/0.jpg)](https://youtu.be/Ds34zGLV2Bo)
+
+
 # DeepskyLog 2019.1
 
 + Issue [#764](https://github.com/DeepskyLog/DeepskyLog/issues/764): Deepsky Stars for Herschel400-II not working
