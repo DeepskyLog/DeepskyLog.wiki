@@ -1,3 +1,7 @@
+# DeepskyLog 2019.2.1
+
++ Issue [#772](https://github.com/DeepskyLog/DeepskyLog/issues/772): Responsive design not working on iPhone
+
 # DeepskyLog 2019.2
 
 + Issue [#766](https://github.com/DeepskyLog/DeepskyLog/issues/766): Add a night mode CSS
