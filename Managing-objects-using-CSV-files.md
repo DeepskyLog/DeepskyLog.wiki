@@ -277,6 +277,3 @@ Example:
 + QUASR = "Quasar";
 + WRNEB = "Wolf Rayet nebula";
 + AA1STAR = "Star";
-+ AA3STAR = "3 stars";
-+ AA4STAR = "4 stars";
-+ AA8STAR = "8 stars";
