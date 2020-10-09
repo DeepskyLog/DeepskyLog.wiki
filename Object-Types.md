@@ -26,8 +26,5 @@ Galaxy cluster      | Structure that consists of galaxies bound together by grav
 Supernova           | Location of a historical supernova                                        |SNOVA
 Star                | Star                                                                      |AA1STAR
 Double star         | Double star                                                               |DS
-3 stars             | Optical or physical triple star                                           |AA3STAR
-4 stars             | Optical or physical quadruple star                                        |AA4STAR
-5 stars             | Optical or physical octuple star                                          |AA8STAR
 Non-existent        | Used to indicate positions of incorrect historical catalogue entries      |NONEX
 
