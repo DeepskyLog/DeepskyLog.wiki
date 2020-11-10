@@ -71,7 +71,7 @@ Example:
 
 Example:
 
-`CON;M 31;AND`
+`CON;M 31;;AND`
  
 + **TYP**: set object type (attention 5 CHARACTERS!)
 
