@@ -10,7 +10,7 @@ Globular cluster    | Spherical collection of stars that orbits the milky way as
 Globular cluster in galaxy| Globular cluster orbiting another galaxy                            |GXAGC
 Bright Nebula       | Covers H-II regions, planetary nebula, supernova remnants <avoid>         |BRTNB
 H-II region         | Large, low-density cloud of partially ionized gas with recent star formation|HII
-Nebula around star  | Emission or reflection nebula around a star                               |STENB
+Nebula around star  | Emission or reflection nebula around a star                               |STNEB
 Diffuse nebula in galaxy| Emission or reflection nebula outside of milky way                    |GXADN
 Emission nebula     | Nebula formed of ionized gases that emits light                           |EMINB
 Emission and reflection nebula| Only for Orion Complex (M42, IC 427, IC 428) <avoid>            |ENRNN
