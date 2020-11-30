@@ -243,37 +243,4 @@ Example:
 + VUL = "Vulpecula";
 
 ## Codes for object types
-+ ASTER = "Asterism";
-+ BRTNB = "Bright nebula";
-+ CLANB = "Cluster with nebulosity";
-+ DS = "Double Star";
-+ DRKNB = "Dark nebula";
-+ EMINB = "Emission nebula";
-+ ENRNN = "Emisson and Reflection nebula";
-+ ENSTR = "Emission nebula around a ster";
-+ GALCL = "Galaxy cluster";
-+ GALXY = "Galaxy";
-+ GLOCL = "Globular cluster";
-+ GXADN = "Diffuse nebula in galaxy";
-+ GXAGC = "Globular cluster in galaxy";
-+ GACAN = "Cluster with nebulosity in galaxy";
-+ HII = "H-II";
-+ LMCCN = "Cluster with nebulosity in LMC";
-+ LMCDN = "Diffuse nebula in LMC";
-+ LMCGC = "Globular cluster in LMC";
-+ LMCOC = "Open cluster in LMC";
-+ NONEX = "Nonexistent";
-+ OPNCL = "Open cluster";
-+ PLNNB = "Planetary nebula";
-+ REFNB = "Reflection nebula";
-+ RNHII = "Reflection nebula and H-II";
-+ SMCCN = "Cluster with nebulosity in SMC";
-+ SMCDN = "Diffuse nebula in SMC";
-+ SMCGC = "Globular cluster in SMC";
-+ SMCOC = "Open cluster in SMC";
-+ SNOVA = "Supernova";
-+ SNREM = "Supernova remnant";
-+ STNEB = "Nebula around star";
-+ QUASR = "Quasar";
-+ WRNEB = "Wolf Rayet nebula";
-+ AA1STAR = "Star";
+[See wiki page on object types](https://github.com/DeepskyLog/DeepskyLog/wiki/Object-Types)
