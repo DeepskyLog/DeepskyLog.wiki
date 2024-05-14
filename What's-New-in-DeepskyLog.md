@@ -1,3 +1,8 @@
+# DeepskyLog 2024.1
+
++ Update to be able to use PHP 8.3
++ Fix the twitter feed 
+
 # DeepskyLog 2019.2.1
 
 + Issue [#772](https://github.com/DeepskyLog/DeepskyLog/issues/772): Responsive design not working on iPhone
