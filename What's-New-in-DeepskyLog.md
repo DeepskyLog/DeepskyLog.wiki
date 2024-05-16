@@ -1,3 +1,7 @@
+# DeepskyLog 2024.2
+
++ Use mailgun to send mails.  This should fix the problem with the mails that are not received after registering or when trying to reset your password.
+
 # DeepskyLog 2024.1
 
 + Update to be able to use PHP 8.3
