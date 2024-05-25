@@ -1,3 +1,10 @@
+# DeepskyLog 2024.3
+
++ Fixed problems when adding new objects
+   + Position angle is not needed anymore
+   + After adding a new object, you will see the details of the new object
+   + An administrator saw a page with only the title, instead of all the details of the object.
+
 # DeepskyLog 2024.2
 
 + Use mailgun to send mails.  This should fix the problem with the mails that are not received after registering or when trying to reset your password.
